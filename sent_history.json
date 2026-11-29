@@ -1,6 +1,6 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-11-29T22:50:57+08:00",
+  "updated_at": "2026-11-29T23:00:29+08:00",
   "items": [
     {
       "url": "https://www.bilibili.com/video/BV1fsyrzGEtC",
@@ -81,6 +81,86 @@
       "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
       "source": "IT之家 · AI",
       "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Vd15zcErL",
+      "bvid": "BV1Vd15zcErL",
+      "title_key": "小白必看一口气搞懂ai到底怎么帮你做自媒体",
+      "title": "【小白必看】一口气搞懂：AI到底怎么帮你做自媒体！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-11-29T23:00:29+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1pB15zkET9",
+      "bvid": "BV1pB15zkET9",
+      "title_key": "漫士所以到底啥是黎曼猜想怎么解决的",
+      "title": "【漫士】所以，到底啥是黎曼猜想？怎么解决的？",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-11-29T23:00:29+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1fs1LzgE53",
+      "bvid": "BV1fs1LzgE53",
+      "title_key": "理性简析许飞厉娜雷霆对谈",
+      "title": "理性简析：许飞厉娜雷霆对谈",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-11-29T23:00:29+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7710853195052990499",
+      "bvid": "",
+      "title_key": "七家中国ai公司被控蒸馏claude模型蒸馏的原理攻防与争议全解附一手资料截图",
+      "title": "七家中国 AI 公司被控「蒸馏」Claude：模型蒸馏的原理、攻防与争议全解（附一手资料截图）",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-11-29T23:00:29+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7712880724412137513",
+      "bvid": "",
+      "title_key": "claudecode团队是如何做代码审查的",
+      "title": "Claude Code 团队是如何做代码审查的",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-11-29T23:00:29+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247635941&idx=2&sn=d07ed8658a28c382f58555670792f1ba",
+      "bvid": "",
+      "title_key": "一个人类数学家的崩溃时刻",
+      "title": "一个人类数学家的崩溃时刻",
+      "source": "硅星人",
+      "sent_at": "2026-11-29T23:00:29+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247635863&idx=1&sn=e7667a38d034a10072a64cdacc7df4da",
+      "bvid": "",
+      "title_key": "媲美seedance25的magi2宣布开源价格只要十分之一",
+      "title": "媲美 Seedance 2.5 的 MAGI-2 宣布开源，价格只要十分之一！",
+      "source": "硅星人",
+      "sent_at": "2026-11-29T23:00:29+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7712366780576038962",
+      "bvid": "",
+      "title_key": "antigravity保姆级实战教程从0到1万字干货",
+      "title": "Antigravity 保姆级实战教程，从 0 到 1 万字干货！",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-11-29T23:00:29+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/034/241.htm",
+      "bvid": "",
+      "title_key": "阿里qoderidev142手机远程控制回归手机能看进度点确认追加指令目前仅支持ios",
+      "title": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-11-29T23:00:29+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/034/240.htm",
+      "bvid": "",
+      "title_key": "曝三星电机首次拒绝某全球科技巨头压价要求mlcc供应收紧成谈判筹码",
+      "title": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-11-29T23:00:29+08:00"
     }
   ]
 }
