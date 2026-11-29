@@ -1,5 +1,86 @@
 {
   "retention_days": 7,
-  "updated_at": "",
-  "items": []
+  "updated_at": "2026-11-29T22:50:57+08:00",
+  "items": [
+    {
+      "url": "https://www.bilibili.com/video/BV1fsyrzGEtC",
+      "bvid": "BV1fsyrzGEtC",
+      "title_key": "超越codexantigravity三大新特性实测gemini4neon加持双模型接力swarm蜂群协作与动态工作流效率倍增还更省token",
+      "title": "🚀超越Codex！ Antigravity 三大新特性实测：Gemini 4 Neon加持！双模型接力、Swarm蜂群协作与动态工作流！效率倍增还更省Token",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1FhymzYEkz",
+      "bvid": "BV1FhymzYEkz",
+      "title_key": "ai圈大地震antigravity祭出缓存核弹ai圈大地震neon实际用量还在涨官宣开发bankedreset",
+      "title": "AI 圈大地震！ Antigravity 祭出缓存核弹 AI 圈大地震！Neon 实际用量还在涨，官宣开发 banked reset！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/034/132.htm",
+      "bvid": "",
+      "title_key": "谷歌deepmindai自我改进推动近期模型能力跃升gemini4neon创单日使用量新高",
+      "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Uo1HzkEv2",
+      "bvid": "BV1Uo1HzkEv2",
+      "title_key": "炸裂deepseek榨干昇腾985物理极限网页惊现计费明细opus56疑似灰测英伟达停发东南亚ai日报1127",
+      "title": "炸裂！DeepSeek榨干昇腾98.5%物理极限，网页惊现计费明细？Opus 5.6疑似灰测，英伟达停发东南亚｜ AI 日报 11.27",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7712535963520892938",
+      "bvid": "",
+      "title_key": "agent没有魔法只有一个循环自己写了个deepseek编码助手拆开讲清它怎么干活",
+      "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7710893312785465387",
+      "bvid": "",
+      "title_key": "gemini4neonantigravity干活真猛啊",
+      "title": "Gemini 4 Neon+Antigravity，干活真猛啊。",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7712381923054583817",
+      "bvid": "",
+      "title_key": "谷歌又搞事情gemini可以在claudecodecodex中带劲蹬了",
+      "title": "谷歌又搞事情，Gemini 可以在 Claude Code/Codex 中带劲蹬了。",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247635951&idx=1&sn=4a580b74e95c9a9248bff234f13342dc",
+      "bvid": "",
+      "title_key": "本周ai项目推荐灵创万象mirros超衍智能rsi公司们都在干什么",
+      "title": "本周AI项目推荐：灵创万象、MirroS、超衍智能...RSI公司们都在干什么",
+      "source": "硅星人",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247635863&idx=2&sn=2522c33fe3f688f853a7f276bae831de",
+      "bvid": "",
+      "title_key": "对话everblessed用ai戒指寻找另一种personalagent之路已获reidhoffman机构等千万美元投资",
+      "title": "对话Everblessed：用AI戒指寻找另一种Personal Agent之路，已获Reid Hoffman机构等千万美元投资",
+      "source": "硅星人",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/034/228.htm",
+      "bvid": "",
+      "title_key": "hmdrise手机发布机内ai助手支持22种印度语",
+      "title": "HMD Rise 手机发布，机内 AI 助手支持 22 种印度语",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-11-29T22:50:57+08:00"
+    }
+  ]
 }
