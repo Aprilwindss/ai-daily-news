@@ -1,5 +1,4 @@
 # Dependencies for AI Daily News Digest
 requests>=2.31.0
 feedparser>=6.0.11
-yagmail>=0.15.293
 python-dotenv>=1.0.1

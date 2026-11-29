@@ -31,18 +31,21 @@ import logging
 import math
 import os
 import re
+import smtplib
 import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
-from email.utils import parsedate_to_datetime
+from email.header import Header
+from email.mime.multipart import MIMEMultipart
+from email.mime.text import MIMEText
+from email.utils import formataddr, parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
 import feedparser
 import requests
-import yagmail
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
@@ -2375,12 +2378,32 @@ def build_html_email(
 
 
 # =============================================================================
-# 8. 邮件发送模块（基于 yagmail + SSL 加密 SMTP）
+# 8. 邮件发送模块（基于标准库 smtplib + MIME，原样发送 text/html，绝不破坏排版）
 # =============================================================================
 
 
+def build_mime_message(
+    sender_email: str,
+    receivers: list[str],
+    subject: str,
+    html_content: str,
+) -> MIMEMultipart:
+    """构造标准 multipart/alternative MIME 邮件，确保各大邮箱客户端按 HTML 正常渲染。"""
+    msg = MIMEMultipart("alternative")
+    msg["From"] = formataddr((str(Header("AI 每日精选", "utf-8")), sender_email))
+    msg["To"] = ", ".join(receivers)
+    msg["Subject"] = str(Header(subject, "utf-8"))
+
+    # 纯文本兜底（仅当极少数终端禁用 HTML 时显示）
+    plain_fallback = f"{subject}\n\n请使用支持 HTML 的邮箱客户端查看完整排版内容。"
+    msg.attach(MIMEText(plain_fallback, "plain", "utf-8"))
+    # 核心 HTML 正文：严格使用 text/html; charset=utf-8，原样发送不改写任何标签与 CSS
+    msg.attach(MIMEText(html_content, "html", "utf-8"))
+    return msg
+
+
 def send_email(subject: str, html_content: str) -> None:
-    """读取环境变量并通过 SMTP 服务发送 HTML 邮件（默认适配 QQ 邮箱）。"""
+    """读取环境变量并通过 SSL/STARTTLS SMTP 发送标准 HTML 邮件（默认适配 QQ 邮箱）。"""
     sender_email = (os.getenv("SENDER_EMAIL") or "").strip()
     sender_auth_code = (os.getenv("SENDER_AUTH_CODE") or "").strip()
     receiver_raw = (os.getenv("RECEIVER_EMAIL") or "").strip()
@@ -2404,6 +2427,7 @@ def send_email(subject: str, html_content: str) -> None:
 
     receivers = [addr.strip() for addr in receiver_raw.split(",") if addr.strip()]
     use_ssl = smtp_port == 465
+    msg = build_mime_message(sender_email, receivers, subject, html_content)
 
     logger.info(
         "正在连接 SMTP 服务器 %s:%d（SSL=%s），准备发送给 %d 个收件人 ...",
@@ -2413,19 +2437,17 @@ def send_email(subject: str, html_content: str) -> None:
         len(receivers),
     )
 
-    with yagmail.SMTP(
-        user=sender_email,
-        password=sender_auth_code,
-        host=smtp_host,
-        port=smtp_port,
-        smtp_ssl=use_ssl,
-    ) as yag:
-        yag.send(
-            to=receivers,
-            subject=subject,
-            contents=[yagmail.raw(html_content)],
-            prettify_html=False,
-        )
+    if use_ssl:
+        with smtplib.SMTP_SSL(smtp_host, smtp_port, timeout=20) as server:
+            server.login(sender_email, sender_auth_code)
+            server.sendmail(sender_email, receivers, msg.as_string())
+    else:
+        with smtplib.SMTP(smtp_host, smtp_port, timeout=20) as server:
+            server.ehlo()
+            server.starttls()
+            server.ehlo()
+            server.login(sender_email, sender_auth_code)
+            server.sendmail(sender_email, receivers, msg.as_string())
 
     logger.info("邮件发送成功！主题：%s", subject)
 
