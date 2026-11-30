@@ -2,9 +2,9 @@ name: AI Daily News Digest
 
 on:
   schedule:
-    # 北京时间（UTC+8）每天早上 08:53 = UTC 时间每天 00:53
+    # 北京时间（UTC+8）每天早上 06:53 = UTC 时间每天 22:53
     # 故意避开全球整点(0分)与半点(30分)排队高峰，大幅减少 GitHub Actions 延迟
-    - cron: "53 0 * * *"
+    - cron: "53 22 * * *"
 
   # 支持在 GitHub 网页端 Actions 页面手动点击 "Run workflow" 立即测试运行
   workflow_dispatch:
