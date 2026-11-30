@@ -39,7 +39,7 @@ from datetime import datetime, timedelta, timezone
 from email.header import Header
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
-from email.utils import formataddr, parsedate_to_datetime
+from email.utils import formataddr, formatdate, parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
@@ -1066,6 +1066,7 @@ def fetch_bilibili_ai_tech(
 
                 owner = (v.get("owner") or {}).get("name") or ""
                 pub_dt = parse_timestamp(v.get("pubdate"), fallback_dt=now_bj)
+                dur_text = format_duration_value(v.get("duration"))
 
                 fallback_summary = (
                     f"科技 UP 主「{owner}」发布于 B站{tname or '科技'}区（标签：{tag_label}），"
@@ -1096,6 +1097,7 @@ def fetch_bilibili_ai_tech(
                         base_weight=23.0,
                         extra_bonus=tag_bonus,
                         bvid=bvid,
+                        duration_text=dur_text,
                     )
                 )
         except Exception as exc:
@@ -1150,6 +1152,7 @@ def fetch_bilibili_ai_tech(
                 danmaku = int(v.get("video_review") or 0)
                 owner = (v.get("author") or "").strip()
                 pub_dt = parse_timestamp(v.get("pubdate"), fallback_dt=now_bj)
+                dur_text = format_duration_value(v.get("duration"))
 
                 fallback_summary = (
                     f"UP主「{owner}」分享的「{tag_label}」相关内容，"
@@ -1181,6 +1184,7 @@ def fetch_bilibili_ai_tech(
                         base_weight=23.0,
                         extra_bonus=tag_bonus,
                         bvid=bvid,
+                        duration_text=dur_text,
                     )
                 )
         except Exception:
@@ -1557,6 +1561,47 @@ def format_duration(seconds: int | float) -> str:
     return f"{m:02d}:{s:02d}"
 
 
+def format_duration_value(raw_duration: Any) -> str:
+    """兼容 B站热榜的秒数(int)与搜索接口的 'MM:SS'(str) 格式。"""
+    if isinstance(raw_duration, (int, float)):
+        return format_duration(raw_duration)
+    text = str(raw_duration or "").strip()
+    if not text:
+        return ""
+    if ":" in text:
+        parts = [p.strip() for p in text.split(":")]
+        if all(p.isdigit() for p in parts):
+            return ":".join(p.zfill(2) if i > 0 or len(parts) == 2 else p for i, p in enumerate(parts))
+    if text.isdigit():
+        return format_duration(int(text))
+    return ""
+
+
+def ensure_bilibili_cookies(session: requests.Session, headers: dict[str, str]) -> None:
+    """确保会话带有 B站 buvid3/buvid4 Cookie，降低云端 IP 请求 view 接口触发 412 的概率。"""
+    if session.cookies.get("buvid3"):
+        return
+    try:
+        resp = session.get(
+            "https://api.bilibili.com/x/frontend/finger/spi",
+            headers=headers,
+            timeout=(4, 6),
+        )
+        if resp.ok and resp.json().get("code") == 0:
+            data = resp.json().get("data") or {}
+            if data.get("b_3"):
+                session.cookies.set("buvid3", str(data["b_3"]), domain=".bilibili.com")
+            if data.get("b_4"):
+                session.cookies.set("buvid4", str(data["b_4"]), domain=".bilibili.com")
+            return
+    except Exception:
+        pass
+    try:
+        session.get("https://www.bilibili.com/", headers=headers, timeout=(4, 8))
+    except Exception:
+        pass
+
+
 def extract_bili_chapters(raw_desc: str) -> tuple[list[str], str]:
     """
     从 B站视频简介中识别时间轴章节（如 00:05 xxx 01:28 xxx），
@@ -1721,6 +1766,7 @@ def enrich_bilibili_selected_items(
         "Referer": "https://www.bilibili.com/",
         "Origin": "https://www.bilibili.com",
     }
+    ensure_bilibili_cookies(session, bili_headers)
 
     for item in bili_items:
         full_desc = item.summary
@@ -1748,7 +1794,8 @@ def enrich_bilibili_selected_items(
                 data = payload.get("data") or {}
                 if data.get("desc"):
                     full_desc = str(data.get("desc"))
-                item.duration_text = format_duration(data.get("duration") or 0)
+                if data.get("duration"):
+                    item.duration_text = format_duration(data.get("duration") or 0)
                 tname = (data.get("tname") or "").strip()
                 aid = int(data.get("aid") or 0)
                 cid = int(data.get("cid") or 0)
@@ -2023,60 +2070,59 @@ def collect_and_rank_news(
             all_items.extend(fetched_items)
             source_statuses.append(status_label)
 
-    # 1. 本次批次内 URL 与标题去重
-    seen_urls: set[str] = set()
-    seen_titles: set[str] = set()
-    deduped: list[NewsItem] = []
-    for item in all_items:
-        norm_url = normalize_url_key(item.link)
-        norm_title = normalize_title_key(item.title)
-        if norm_url in seen_urls or (norm_title and norm_title in seen_titles):
-            continue
-        seen_urls.add(norm_url)
-        if norm_title:
-            seen_titles.add(norm_title)
-        deduped.append(item)
+        # 1. 本次批次内 URL 与标题去重
+        seen_urls: set[str] = set()
+        seen_titles: set[str] = set()
+        deduped: list[NewsItem] = []
+        for item in all_items:
+            norm_url = normalize_url_key(item.link)
+            norm_title = normalize_title_key(item.title)
+            if norm_url in seen_urls or (norm_title and norm_title in seen_titles):
+                continue
+            seen_urls.add(norm_url)
+            if norm_title:
+                seen_titles.add(norm_title)
+            deduped.append(item)
 
-    # 2. 第一阶段：使用全量近一周语料自动提取高讨论度 AI 关键词（不因历史去重丢失热点信号）
-    weekly_topics = discover_weekly_hot_keywords(
-        deduped, now_bj=now_bj, lookback_hours=lookback_hours
-    )
-
-    # 3. 跨天历史去重：过滤掉最近 7 天已经推送过的文章与视频，保证每天内容不重样
-    unseen_items, skipped_history_count = filter_already_sent_items(deduped, history_records)
-    if skipped_history_count > 0:
-        logger.info(
-            "跨天历史去重：已跳过近 7 天推过的 %d 条内容，剩余 %d 条全新内容参与今日精选",
-            skipped_history_count,
-            len(unseen_items),
+        # 2. 第一阶段：使用全量近一周语料自动提取高讨论度 AI 关键词（不因历史去重丢失热点信号）
+        weekly_topics = discover_weekly_hot_keywords(
+            deduped, now_bj=now_bj, lookback_hours=lookback_hours
         )
 
-    # 4. 按平台独立应用 7 天时间窗口（避免某平台爆款视频因超过 7 天被全局一刀切清零）
-    candidates = apply_per_source_time_window(
-        unseen_items, cutoff_dt=cutoff_dt, min_per_source=max_per_source
-    )
+        # 3. 跨天历史去重：过滤掉最近 7 天已经推送过的文章与视频，保证每天内容不重样
+        unseen_items, skipped_history_count = filter_already_sent_items(deduped, history_records)
+        if skipped_history_count > 0:
+            logger.info(
+                "跨天历史去重：已跳过近 7 天推过的 %d 条内容，剩余 %d 条全新内容参与今日精选",
+                skipped_history_count,
+                len(unseen_items),
+            )
 
-    # 5. 第二阶段：根据本周热门关键词精准匹配与打分
-    for item in candidates:
-        score_item_with_topics(item, now_bj, lookback_hours, weekly_topics)
+        # 4. 按平台独立应用 7 天时间窗口（避免某平台爆款视频因超过 7 天被全局一刀切清零）
+        candidates = apply_per_source_time_window(
+            unseen_items, cutoff_dt=cutoff_dt, min_per_source=max_per_source
+        )
 
-    hot_matched_count = sum(1 for it in candidates if it.matched_topics)
-    logger.info(
-        "热词精准匹配统计：全新候选池 %d 条中，有 %d 条命中了本周热门关键词",
-        len(candidates),
-        hot_matched_count,
-    )
+        # 5. 第二阶段：根据本周热门关键词精准匹配与打分
+        for item in candidates:
+            score_item_with_topics(item, now_bj, lookback_hours, weekly_topics)
 
-    # 6. 严格跨平台轮询均摊（每平台硬上限 3 条，总计 10 条）
-    selected = select_balanced_items(
-        candidates,
-        max_total_items=max_total_items,
-        max_per_source=max_per_source,
-    )
+        hot_matched_count = sum(1 for it in candidates if it.matched_topics)
+        logger.info(
+            "热词精准匹配统计：全新候选池 %d 条中，有 %d 条命中了本周热门关键词",
+            len(candidates),
+            hot_matched_count,
+        )
 
-    # 7. 为最终入选的 B站视频补充完整简介与内容要点总结
-    with create_http_session() as enrich_session:
-        enrich_bilibili_selected_items(enrich_session, selected)
+        # 6. 严格跨平台轮询均摊（每平台硬上限 3 条，总计 10 条）
+        selected = select_balanced_items(
+            candidates,
+            max_total_items=max_total_items,
+            max_per_source=max_per_source,
+        )
+
+        # 7. 复用同一 HTTP Session（携带 B站 Cookie）为入选 B站视频补充完整简介与要点总结
+        enrich_bilibili_selected_items(session, selected)
 
     return selected, weekly_topics, source_statuses
 
@@ -2393,6 +2439,7 @@ def build_mime_message(
     msg["From"] = formataddr((str(Header("AI 每日精选", "utf-8")), sender_email))
     msg["To"] = ", ".join(receivers)
     msg["Subject"] = str(Header(subject, "utf-8"))
+    msg["Date"] = formatdate(localtime=True)
 
     # 纯文本兜底（仅当极少数终端禁用 HTML 时显示）
     plain_fallback = f"{subject}\n\n请使用支持 HTML 的邮箱客户端查看完整排版内容。"
