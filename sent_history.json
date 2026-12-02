@@ -1,6 +1,6 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-01T19:16:47+08:00",
+  "updated_at": "2026-12-03T01:54:29+08:00",
   "items": [
     {
       "url": "https://www.bilibili.com/video/BV1fsyrzGEtC",
@@ -161,6 +161,86 @@
       "title": "恐慌已经成了最好的Benchmark",
       "source": "硅星人",
       "sent_at": "2026-12-01T19:16:47+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/036/048.htm",
+      "bvid": "",
+      "title_key": "男子与claude聊天时扬言要炸毁anthropic总部fbi跨国通知韩国警方出动",
+      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/036/008.htm",
+      "bvid": "",
+      "title_key": "anthropic与亚马逊推出claudemanagedagents支持在aws环境中运行自主ai智能体",
+      "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/036/042.htm",
+      "bvid": "",
+      "title_key": "openai宣布chatgpt支持查找电影演唱会等线下活动还可绕过经销商直接购买礼品卡",
+      "title": "OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1891Hz1EDz",
+      "bvid": "BV1891Hz1EDz",
+      "title_key": "为了天天打游戏我把刘晓艳装进了三角洲行动里我用gpt和deepseek开发了背单词小游戏",
+      "title": "为了天天打游戏，我把刘晓艳装进了三角洲行动里！我用GPT和DeepSeek开发了背单词小游戏！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7713980206722564139",
+      "bvid": "",
+      "title_key": "11月编程agent排名arena第一是claude而另一张榜第一是gemini",
+      "title": "11 月编程 Agent 排名：Arena 第一是 Claude，而另一张榜第一是 Gemini",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Sv1CzTEX6",
+      "bvid": "BV1Sv1CzTEX6",
+      "title_key": "超越苹果的mr头显会是它吗picospacepro上手",
+      "title": "超越苹果的MR头显，会是它吗？PICO Space Pro上手",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636078&idx=2&sn=48b4ec64dca5f2347455f88f2f185ea4",
+      "bvid": "",
+      "title_key": "宫斗开始了黄仁勋连发两记大招",
+      "title": "“宫斗”开始了，黄仁勋连发两记大招",
+      "source": "硅星人",
+      "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247635951&idx=1&sn=4a580b74e95c9a9248bff234f13342dc",
+      "bvid": "",
+      "title_key": "本周ai项目推荐灵创万象mirros超衍智能rsi公司们都在干什么",
+      "title": "本周AI项目推荐：灵创万象、MirroS、超衍智能...RSI公司们都在干什么",
+      "source": "硅星人",
+      "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7713879164973662258",
+      "bvid": "",
+      "title_key": "为什么我们很难做出和英伟达媲美的ai芯片",
+      "title": "为什么我们很难做出和英伟达媲美的 AI 芯片？",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7712021656399675407",
+      "bvid": "",
+      "title_key": "大模型蒸馏到底在蒸什么一篇文章搞懂知识蒸馏概念",
+      "title": "大模型蒸馏到底在蒸什么？一篇文章搞懂知识蒸馏概念",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-03T01:54:29+08:00"
     }
   ]
 }
