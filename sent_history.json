@@ -1,6 +1,6 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-03T01:54:29+08:00",
+  "updated_at": "2026-12-04T05:52:07+08:00",
   "items": [
     {
       "url": "https://www.bilibili.com/video/BV1fsyrzGEtC",
@@ -241,6 +241,86 @@
       "title": "大模型蒸馏到底在蒸什么？一篇文章搞懂知识蒸馏概念",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-03T01:54:29+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636136&idx=2&sn=c28e0b61777ced1ab8544aa2c7edf562",
+      "bvid": "",
+      "title_key": "anthropic要借aws偷deepseek们的家了",
+      "title": "Anthropic 要借 AWS偷DeepSeek们的家了",
+      "source": "硅星人",
+      "sent_at": "2026-12-04T05:52:07+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1L7xm64EHP",
+      "bvid": "BV1L7xm64EHP",
+      "title_key": "deepseekharness大肥鱼终极教程新手进阶插件生态界面美化手机端互通全能鲸鱼娘附完整文档",
+      "title": "DeepSeek Harness 大肥鱼终极 教程 ：新手进阶/插件生态/界面美化/手机端互通/全能鲸鱼娘【附完整文档】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-04T05:52:07+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/036/622.htm",
+      "bvid": "",
+      "title_key": "deepseek发布开源ai风险管控文件设三道防线或为未来更强模型设开源门槛",
+      "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-04T05:52:07+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/036/604.htm",
+      "bvid": "",
+      "title_key": "全新智己ls9内饰官图公布30英寸6k全景座舱屏12月10日亮相",
+      "title": "全新智己 LS9 内饰官图公布：30 英寸 6K 全景座舱屏，12 月 10 日亮相",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-04T05:52:07+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/036/602.htm",
+      "bvid": "",
+      "title_key": "anthropic将在印度设立前沿ai应用实验室进一步扩大政府研究机构合作",
+      "title": "Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-04T05:52:07+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1BVEs6LENZ",
+      "bvid": "BV1BVEs6LENZ",
+      "title_key": "2026最新codexcodex保姆级完整教程codex新手保姆级教程最强ai助手从入门到进阶22分钟速通codex附教程文档安装包",
+      "title": "【2026最新Codex】Codex保姆级完整 教程 -Codex新手保姆级 教程 -最强AI助手！从入门到进阶，22分钟速通Codex！【附 教程 文档安装包】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-04T05:52:07+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636002&idx=1&sn=b151cf94cd3ae35a82169ca30f9cbca3",
+      "bvid": "",
+      "title_key": "被上一代ai游戏开发者踩过的坑正在成为下一代路灯",
+      "title": "被上一代 AI 游戏开发者踩过的坑，正在成为下一代路灯",
+      "source": "硅星人",
+      "sent_at": "2026-12-04T05:52:07+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636031&idx=1&sn=32df96f68f323b5452c80e02bda8df9d",
+      "bvid": "",
+      "title_key": "当黑客松不再采数据训模型具身模型开箱即用产业应用是更大赛场",
+      "title": "当黑客松不再采数据训模型：具身模型“开箱即用”，产业应用是更大“赛场”",
+      "source": "硅星人",
+      "sent_at": "2026-12-04T05:52:07+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7713899631357706250",
+      "bvid": "",
+      "title_key": "智能体运行框架图解piopencodehermes和openclaw",
+      "title": "智能体运行框架图解：Pi、OpenCode、Hermes 和 OpenClaw",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-04T05:52:07+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7714193142933340198",
+      "bvid": "",
+      "title_key": "当99的代码由ai编写codereview该怎么做",
+      "title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-04T05:52:07+08:00"
     }
   ]
 }
