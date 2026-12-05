@@ -1,6 +1,6 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-04T19:19:22+08:00",
+  "updated_at": "2026-12-05T11:53:17+08:00",
   "items": [
     {
       "url": "https://www.bilibili.com/video/BV1fsyrzGEtC",
@@ -401,6 +401,86 @@
       "title": "审美在线 + 成本碾压，Step5 实测：平替 Astra，不烧心！",
       "source": "硅星人",
       "sent_at": "2026-12-04T19:19:22+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/338.htm",
+      "bvid": "",
+      "title_key": "anthropic回应openaiai限速倡议仍难以遏制前沿ai风险",
+      "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/345.htm",
+      "bvid": "",
+      "title_key": "因ai智能体逃逸问题anthropicopenai双双面临欧盟调查",
+      "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1gYkpzME33",
+      "bvid": "BV1gYkpzME33",
+      "title_key": "在b站就能玩到的爆破和搜打撤点击即玩b站ai创造公开赛",
+      "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1KjoxBoEQJ",
+      "bvid": "BV1KjoxBoEQJ",
+      "title_key": "8分钟搞定claudecode保姆级安装原理真实用法国内直连",
+      "title": "8分钟搞定！Claude Code 保姆级安装+原理+真实用法（国内直连）",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/375.htm",
+      "bvid": "",
+      "title_key": "路透社英伟达ceo黄仁勋12月10日将再赴国会作证",
+      "title": "路透社：英伟达 CEO 黄仁勋 12 月 10 日将再赴国会作证",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1VkgK6NEZS",
+      "bvid": "BV1VkgK6NEZS",
+      "title_key": "deepseekharness首发实测入门教程夯爆了梁神我错了",
+      "title": "DeepSeek Harness 首发实测 + 入门 教程 ，夯爆了！梁神我错了",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7714593032323645466",
+      "bvid": "",
+      "title_key": "claudecode团队是如何做代码审查的",
+      "title": "Claude Code 团队是如何做代码审查的",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636174&idx=2&sn=2803a3ade04c70f9758cf9ca67681f43",
+      "bvid": "",
+      "title_key": "我们研究了914家ai公司重新理解了泡沫",
+      "title": "我们研究了914家AI公司，重新理解了泡沫",
+      "source": "硅星人",
+      "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7714488902112182323",
+      "bvid": "",
+      "title_key": "anthropic和openai同时宣布放慢下一代模型的训练",
+      "title": "Anthropic 和 OpenAI 同时宣布：放慢下一代模型的训练",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636136&idx=1&sn=c928882c72ebe8ec8fb6f247361c0596",
+      "bvid": "",
+      "title_key": "给ai发一张正式工牌千余家企业试水后豆包工作ai同事来了",
+      "title": "给 AI 发一张正式工牌：千余家企业试水后，豆包工作 AI 同事来了",
+      "source": "硅星人",
+      "sent_at": "2026-12-05T11:53:17+08:00"
     }
   ]
 }
