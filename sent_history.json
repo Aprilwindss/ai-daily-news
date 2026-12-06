@@ -1,6 +1,6 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-05T11:53:17+08:00",
+  "updated_at": "2026-12-06T11:33:53+08:00",
   "items": [
     {
       "url": "https://www.bilibili.com/video/BV1fsyrzGEtC",
@@ -481,6 +481,86 @@
       "title": "给 AI 发一张正式工牌：千余家企业试水后，豆包工作 AI 同事来了",
       "source": "硅星人",
       "sent_at": "2026-12-05T11:53:17+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/580.htm",
+      "bvid": "",
+      "title_key": "马斯克在线急租现成的英伟达gb300算力专供grok推理",
+      "title": "马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/599.htm",
+      "bvid": "",
+      "title_key": "anthropic数学家借助claude攻克黎曼猜想百万美元奖金该给谁成难题",
+      "title": "Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/562.htm",
+      "bvid": "",
+      "title_key": "anthropic和openai联合声明尚未发布的模型找到互联网加密算法漏洞强烈支持加快转向后量子密码学",
+      "title": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1xwVr6FEh4",
+      "bvid": "BV1xwVr6FEh4",
+      "title_key": "全748集目前b站最全最细的aiagent开发零基础教程2026最新版包含所有干货七天就能从小白到大神少走99的弯路学完即就业带你玩转ai",
+      "title": "【全748集】目前B站最全最细的 AI Agent 开发零基础教程，2026最新版，包含所有干货！七天就能从小白到大神！少走99%的弯路！学完即就业，带你玩转 AI ！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7714541774019067930",
+      "bvid": "",
+      "title_key": "sensenovau16python部署实战从环境准备到生成第一张图",
+      "title": "SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636269&idx=1&sn=ef7e448d4a1860fda38fd849599bbc93",
+      "bvid": "",
+      "title_key": "xai华人联创创业要让ai预测未来先造个时光机出来",
+      "title": "xAI华人联创创业：要让AI预测未来，先造个“时光机”出来",
+      "source": "硅星人",
+      "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV12QPme7EN9",
+      "bvid": "BV12QPme7EN9",
+      "title_key": "摆脱卡顿deepseek全网最全的实战技巧建议收藏",
+      "title": "【摆脱卡顿】 DeepSeek 全网最全的实战技巧！建议收藏～",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1NGf2YtE8r",
+      "bvid": "BV1NGf2YtE8r",
+      "title_key": "deepseekr1推理模型完全本地部署保姆级教程断网运行无惧隐私威胁大语言模型推理时调参cpugpu混合推理32b轻松本地部署",
+      "title": "DeepSeek R1 推理模型 完全本地部署 保姆级 教程 断网运行 无惧隐私威胁 大语言模型推理时调参 CPU GPU 混合推理 32B 轻松本地部署",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636269&idx=2&sn=88e71c707ed0db4990a9a772dba226dc",
+      "bvid": "",
+      "title_key": "每个月上千元的账单把大学生分成了三六九等",
+      "title": "每个月上千元的账单，把大学生分成了三六九等。。。",
+      "source": "硅星人",
+      "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7715275686121914377",
+      "bvid": "",
+      "title_key": "用googleantigravity踩遍登录和环境坑后我开源了个30秒只读体检脚本agentskill",
+      "title": "用 Google Antigravity 踩遍登录和环境坑后，我开源了个 30 秒只读体检脚本 + Agent Skill",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-06T11:33:53+08:00"
     }
   ]
 }
