@@ -1,6 +1,6 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-06T11:33:53+08:00",
+  "updated_at": "2026-12-07T11:50:43+08:00",
   "items": [
     {
       "url": "https://www.bilibili.com/video/BV1fsyrzGEtC",
@@ -561,6 +561,86 @@
       "title": "用 Google Antigravity 踩遍登录和环境坑后，我开源了个 30 秒只读体检脚本 + Agent Skill",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-06T11:33:53+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/853.htm",
+      "bvid": "",
+      "title_key": "身高205米全球最高全尺寸双足人形机器人鸿鹄贰号发布",
+      "title": "身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/835.htm",
+      "bvid": "",
+      "title_key": "韩国首尔市长吴世勋到访深圳考察亿航空中交通小马智行自动驾驶优必选人形机器人",
+      "title": "韩国首尔市长吴世勋到访深圳，考察亿航空中交通、小马智行自动驾驶、优必选人形机器人",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1btH36uEru",
+      "bvid": "BV1btH36uEru",
+      "title_key": "为什么你的deepseek和别人不一样实测揭秘",
+      "title": "为什么你的DeepSeek，和别人不一样？【实测揭秘】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/037/807.htm",
+      "bvid": "",
+      "title_key": "spacex总裁格温妮ai数据中心建设急需焊工电工技工收入常超刚毕业工程师",
+      "title": "SpaceX 总裁格温妮：AI 数据中心建设急需焊工电工，技工收入常超刚毕业工程师",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7715269542658015266",
+      "bvid": "",
+      "title_key": "agentharness架构演进与核心设计原则基于piopencodehermesopenclaw的对比研究",
+      "title": "Agent Harness 架构演进与核心设计原则：基于 Pi、OpenCode、Hermes、OpenClaw 的对比研究",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1bFCgzKEfm",
+      "bvid": "BV1bFCgzKEfm",
+      "title_key": "英伟达ai服务器全面暂停出货数据中心现金流危机加剧显卡日报12月7日",
+      "title": "英伟达AI服务器全面暂停出货：数据中心现金流危机加剧｜显卡日报12月7日",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636280&idx=1&sn=952281f31983a835635cbfa57006e07a",
+      "bvid": "",
+      "title_key": "本周ai项目推荐persomvivixairbuild应用层正在复苏",
+      "title": "本周AI项目推荐｜Persom、Vivix、AirBuild...应用层正在复苏？",
+      "source": "硅星人",
+      "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636280&idx=2&sn=1cef2080c94e194213c420177ae8362a",
+      "bvid": "",
+      "title_key": "拥抱ai后他是世界上最快乐的数学家",
+      "title": "拥抱 AI 后，他是世界上最快乐的数学家",
+      "source": "硅星人",
+      "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7715045210581221416",
+      "bvid": "",
+      "title_key": "当harness标准化后工程师还剩什么",
+      "title": "当 Harness 标准化后，工程师还剩什么？",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7715391159489265664",
+      "bvid": "",
+      "title_key": "删掉1800行编排代码后我用agentnative薄aop重写了内容工作台",
+      "title": "删掉 1800 行编排代码后，我用 Agent-Native + 薄 AOP 重写了内容工作台",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-07T11:50:43+08:00"
     }
   ]
 }
