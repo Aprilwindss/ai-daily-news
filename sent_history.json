@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-07T11:50:43+08:00",
+  "updated_at": "2026-12-08T15:55:36+08:00",
   "items": [
-    {
-      "url": "https://www.bilibili.com/video/BV1fsyrzGEtC",
-      "bvid": "BV1fsyrzGEtC",
-      "title_key": "超越codexantigravity三大新特性实测gemini4neon加持双模型接力swarm蜂群协作与动态工作流效率倍增还更省token",
-      "title": "🚀超越Codex！ Antigravity 三大新特性实测：Gemini 4 Neon加持！双模型接力、Swarm蜂群协作与动态工作流！效率倍增还更省Token",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1Uo1HzkEv2",
-      "bvid": "BV1Uo1HzkEv2",
-      "title_key": "炸裂deepseek榨干昇腾985物理极限网页惊现计费明细opus56疑似灰测英伟达停发东南亚ai日报1127",
-      "title": "炸裂！DeepSeek榨干昇腾98.5%物理极限，网页惊现计费明细？Opus 5.6疑似灰测，英伟达停发东南亚｜ AI 日报 11.27",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/034/506.htm",
-      "bvid": "",
-      "title_key": "ai大模型周榜谷歌gemini4neonxhigh登综合榜第3字节seedream55首秀杀入生图榜第11",
-      "title": "AI 大模型周榜：谷歌 Gemini 4 Neon xHigh 登综合榜第 3，字节 Seedream 5.5 首秀杀入生图榜第 11",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1FhymzYEkz",
-      "bvid": "BV1FhymzYEkz",
-      "title_key": "ai圈大地震antigravity祭出缓存核弹ai圈大地震neon实际用量还在涨官宣开发bankedreset",
-      "title": "AI 圈大地震！ Antigravity 祭出缓存核弹 AI 圈大地震！Neon 实际用量还在涨，官宣开发 banked reset！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/034/434.htm",
-      "bvid": "",
-      "title_key": "前openai研究员ai预言家阿申布伦纳sk海力士将是强化学习时代的英伟达",
-      "title": "前 OpenAI 研究员、“AI 预言家”阿申布伦纳：SK 海力士将是强化学习时代的英伟达",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636002&idx=3&sn=d7fd258a32e836b1d5dd4f7adce6443f",
-      "bvid": "",
-      "title_key": "deepseek限流背后ai时代正在终结互联网的免费逻辑",
-      "title": "DeepSeek限流背后：AI时代，正在终结互联网的免费逻辑",
-      "source": "硅星人",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7712535963520892938",
-      "bvid": "",
-      "title_key": "agent没有魔法只有一个循环自己写了个deepseek编码助手拆开讲清它怎么干活",
-      "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/034/651.htm",
-      "bvid": "",
-      "title_key": "openai在印度打官司在海外训练ai模型是否侵犯印度版权法",
-      "title": "OpenAI 在印度打官司：在海外训练 AI 模型，是否侵犯印度版权法？",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636002&idx=2&sn=163df4aaca87e76d976fe216d13240d6",
-      "bvid": "",
-      "title_key": "ai破解黎曼猜想后提问成了人类最后的堡垒",
-      "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
-      "source": "硅星人",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7713307070553571368",
-      "bvid": "",
-      "title_key": "国产大模型排行调研四张榜单四个头部名单",
-      "title": "国产大模型排行调研：四张榜单，四个头部名单",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-11-30T18:47:22+08:00"
-    },
     {
       "url": "https://www.bilibili.com/video/BV1YS1czoEJ4",
       "bvid": "BV1YS1czoEJ4",
@@ -641,6 +561,86 @@
       "title": "删掉 1800 行编排代码后，我用 Agent-Native + 薄 AOP 重写了内容工作台",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-07T11:50:43+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/038/563.htm",
+      "bvid": "",
+      "title_key": "kimicode桌面版官宣内置浏览器用户能看到智能体在做什么并随时接管",
+      "title": "Kimi Code 桌面版官宣内置浏览器：用户能看到智能体在做什么，并随时接管",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/038/609.htm",
+      "bvid": "",
+      "title_key": "openai首款ai硬件曝光甜甜圈造型围绕chatgptdots打造",
+      "title": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1rv7A6oEeP",
+      "bvid": "BV1rv7A6oEeP",
+      "title_key": "2026版langchain教程langchain快速入门agent智能体rag项目实战",
+      "title": "2026版LangChain教程，langchain快速入门， Agent智能体 rag项目实战",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/038/545.htm",
+      "bvid": "",
+      "title_key": "消息称蚂蚁整合灵光阿宝加码个人智能体",
+      "title": "消息称蚂蚁整合灵光阿宝，加码个人智能体",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7715483987427246122",
+      "bvid": "",
+      "title_key": "harnessengineering在agent优先的世界中用好codex",
+      "title": "Harness Engineering：在 Agent 优先的世界中用好 Codex",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636294&idx=2&sn=346149c33a3011bbc397c8473852846d",
+      "bvid": "",
+      "title_key": "openai被困在增长里",
+      "title": "OpenAI被困在增长里",
+      "source": "硅星人",
+      "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7716000771234611226",
+      "bvid": "",
+      "title_key": "停更半年从前端转到agent的真实经历与思考",
+      "title": "停更半年，从前端转到 Agent 的真实经历与思考",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1tCkSzLEQy",
+      "bvid": "BV1tCkSzLEQy",
+      "title_key": "厉娜再提经济损失许飞画地为牢友情综艺为何变成审判庭后会友期雪山对谈深度分析",
+      "title": "厉娜再提经济损失，许飞画地为牢？友情综艺为何变成审判庭？《后会友期》雪山对谈深度分析",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636294&idx=1&sn=9dd22ed3050d3d3ff5b29deb22911a27",
+      "bvid": "",
+      "title_key": "ai办公无新事",
+      "title": "AI办公无新事",
+      "source": "硅星人",
+      "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7715492239975350307",
+      "bvid": "",
+      "title_key": "workbuddy零基础实战指南搭建你的本地ai智能体工作台",
+      "title": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-08T15:55:36+08:00"
     }
   ]
 }
