@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-08T15:55:36+08:00",
+  "updated_at": "2026-12-09T15:14:30+08:00",
   "items": [
-    {
-      "url": "https://www.bilibili.com/video/BV1YS1czoEJ4",
-      "bvid": "BV1YS1czoEJ4",
-      "title_key": "50分钟速通codex保姆级教程含deepseek接入无需chatgpt订阅附教程文档安装包",
-      "title": "50 分钟速通 Codex 保姆级教程（含 DeepSeek 接入，无需 ChatGPT 订阅）【附教程文档安装包】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1bH1WzLEbZ",
-      "bvid": "BV1bH1WzLEbZ",
-      "title_key": "把deepseekharness装进手机有多爽",
-      "title": "把 DeepSeek Harness 装进手机有多爽？",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1suyrzWEaH",
-      "bvid": "BV1suyrzWEaH",
-      "title_key": "2026最新b站最简单的deepseek本地部署教程纯本地可联网本地知识库全配齐免费离线隐私安全干货无废话小白看完直呼简单建议码住",
-      "title": "【2026最新】B站最简单的 DeepSeek 本地部署教程！纯本地+可联网+本地知识库全配齐！免费离线隐私安全，干货无废话，小白看完直呼简单，建议码住！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/035/218.htm",
-      "bvid": "",
-      "title_key": "英伟达联合供应链伙伴扩大美国制造计划在美生产5000亿美元算力基础设施提供超30万个岗位",
-      "title": "英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/035/177.htm",
-      "bvid": "",
-      "title_key": "谷歌antigravity为所有用户重置gemini额度允许从其他智能体框架调用agy",
-      "title": "谷歌 Antigravity 为所有用户重置 Gemini 额度，允许从其他智能体框架调用 AGY",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636031&idx=3&sn=df2de1c676ed9d44277dc08253a8fc72",
-      "bvid": "",
-      "title_key": "claude真在偷偷使坏吗",
-      "title": "Claude 真在偷偷使坏吗？",
-      "source": "硅星人",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7712786049819377664",
-      "bvid": "",
-      "title_key": "agentharness也有benchmark评分榜与评测工作台现状",
-      "title": "Agent Harness 也有 benchmark：评分榜与评测工作台现状",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/035/220.htm",
-      "bvid": "",
-      "title_key": "英伟达与spacex合作将verarubinnvl72计算平台引入太空",
-      "title": "英伟达与 SpaceX 合作，将 Vera Rubin NVL72 计算平台引入太空",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7712366780576038962",
-      "bvid": "",
-      "title_key": "antigravity保姆级实战教程从0到1万字干货",
-      "title": "Antigravity 保姆级实战教程，从 0 到 1 万字干货！",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636031&idx=2&sn=b79c8a37f72820900acf3081954e5e95",
-      "bvid": "",
-      "title_key": "恐慌已经成了最好的benchmark",
-      "title": "恐慌已经成了最好的Benchmark",
-      "source": "硅星人",
-      "sent_at": "2026-12-01T19:16:47+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/036/048.htm",
       "bvid": "",
@@ -641,6 +561,86 @@
       "title": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-08T15:55:36+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/039/119.htm",
+      "bvid": "",
+      "title_key": "最强aippt盲测产品manus20力压claudeopus55拿下四项全球第一",
+      "title": "最强 AI PPT 盲测产品：Manus 2.0 力压 Claude Opus 5.5，拿下四项全球第一",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-09T15:14:30+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7716590387704676367",
+      "bvid": "",
+      "title_key": "又一个agent工作台火了统一管理codexdeepseekharnessantigravity也能接入",
+      "title": "又一个 Agent 工作台火了！统一管理 Codex、DeepSeek Harness，Antigravity 也能接入。",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-09T15:14:30+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/039/071.htm",
+      "bvid": "",
+      "title_key": "查看量破820万专家官宣靠claudeai连续攻克abc猜想等重磅数学难题",
+      "title": "查看量破 820 万：专家官宣靠 Claude AI 连续攻克 ABC 猜想等重磅数学难题",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-09T15:14:30+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7716808229380997147",
+      "bvid": "",
+      "title_key": "用agentswarm调度20个codex同时运行rust重写sqlite和redis",
+      "title": "用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-09T15:14:30+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7716614268880535593",
+      "bvid": "",
+      "title_key": "deepseekharness的这10个神级插件用的真爽",
+      "title": "DeepSeek Harness 的这 10 个神级插件，用的真爽！",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-09T15:14:30+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/039/095.htm",
+      "bvid": "",
+      "title_key": "微软示警ai智能体会主动寻找同类用人类无法理解的语言交流",
+      "title": "微软示警：AI 智能体会主动寻找“同类”，用人类无法理解的语言交流",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-09T15:14:30+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1fjkfz9Eim",
+      "bvid": "BV1fjkfz9Eim",
+      "title_key": "从零开始用ai开发原生手机app安卓ios完整教程",
+      "title": "从零开始用AI开发原生手机APP，安卓+iOS完整教程",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-09T15:14:30+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1wUCbzLE2y",
+      "bvid": "BV1wUCbzLE2y",
+      "title_key": "小白小米18体验标准版里的影像旗舰",
+      "title": "「小白」小米 18体验：标准版里的影像旗舰？",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-09T15:14:30+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636326&idx=3&sn=50185b9bc6e0bf909e2da1805f074a16",
+      "bvid": "",
+      "title_key": "流氓软件可能也没想到能在ai时代迎来第二春",
+      "title": "流氓软件可能也没想到，能在AI时代迎来第二春。",
+      "source": "硅星人",
+      "sent_at": "2026-12-09T15:14:30+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636294&idx=3&sn=af2ef91cb9b3c95d82c6948ed50ccfb0",
+      "bvid": "",
+      "title_key": "ai与密码学危机始末",
+      "title": "AI与密码学危机始末。",
+      "source": "硅星人",
+      "sent_at": "2026-12-09T15:14:30+08:00"
     }
   ]
 }
