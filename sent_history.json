@@ -1,167 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-10T18:52:32+08:00",
+  "updated_at": "2026-12-11T19:49:59+08:00",
   "items": [
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636136&idx=2&sn=c28e0b61777ced1ab8544aa2c7edf562",
-      "bvid": "",
-      "title_key": "anthropic要借aws偷deepseek们的家了",
-      "title": "Anthropic 要借 AWS偷DeepSeek们的家了",
-      "source": "硅星人",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1L7xm64EHP",
-      "bvid": "BV1L7xm64EHP",
-      "title_key": "deepseekharness大肥鱼终极教程新手进阶插件生态界面美化手机端互通全能鲸鱼娘附完整文档",
-      "title": "DeepSeek Harness 大肥鱼终极 教程 ：新手进阶/插件生态/界面美化/手机端互通/全能鲸鱼娘【附完整文档】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/036/622.htm",
-      "bvid": "",
-      "title_key": "deepseek发布开源ai风险管控文件设三道防线或为未来更强模型设开源门槛",
-      "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/036/604.htm",
-      "bvid": "",
-      "title_key": "全新智己ls9内饰官图公布30英寸6k全景座舱屏12月10日亮相",
-      "title": "全新智己 LS9 内饰官图公布：30 英寸 6K 全景座舱屏，12 月 10 日亮相",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/036/602.htm",
-      "bvid": "",
-      "title_key": "anthropic将在印度设立前沿ai应用实验室进一步扩大政府研究机构合作",
-      "title": "Anthropic 将在印度设立前沿 AI 应用实验室，进一步扩大政府、研究机构合作",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1BVEs6LENZ",
-      "bvid": "BV1BVEs6LENZ",
-      "title_key": "2026最新codexcodex保姆级完整教程codex新手保姆级教程最强ai助手从入门到进阶22分钟速通codex附教程文档安装包",
-      "title": "【2026最新Codex】Codex保姆级完整 教程 -Codex新手保姆级 教程 -最强AI助手！从入门到进阶，22分钟速通Codex！【附 教程 文档安装包】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636002&idx=1&sn=b151cf94cd3ae35a82169ca30f9cbca3",
-      "bvid": "",
-      "title_key": "被上一代ai游戏开发者踩过的坑正在成为下一代路灯",
-      "title": "被上一代 AI 游戏开发者踩过的坑，正在成为下一代路灯",
-      "source": "硅星人",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636031&idx=1&sn=32df96f68f323b5452c80e02bda8df9d",
-      "bvid": "",
-      "title_key": "当黑客松不再采数据训模型具身模型开箱即用产业应用是更大赛场",
-      "title": "当黑客松不再采数据训模型：具身模型“开箱即用”，产业应用是更大“赛场”",
-      "source": "硅星人",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7713899631357706250",
-      "bvid": "",
-      "title_key": "智能体运行框架图解piopencodehermes和openclaw",
-      "title": "智能体运行框架图解：Pi、OpenCode、Hermes 和 OpenClaw",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7714193142933340198",
-      "bvid": "",
-      "title_key": "当99的代码由ai编写codereview该怎么做",
-      "title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-04T05:52:07+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/037/075.htm",
-      "bvid": "",
-      "title_key": "云算力token等新兴业务快速演进工信部规范互联网数据中心业务计费管理工作",
-      "title": "云、算力、Token 等新兴业务快速演进，工信部规范互联网数据中心业务计费管理工作",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/037/190.htm",
-      "bvid": "",
-      "title_key": "阿里巴巴开放百慕大科研大模型系统为全球科学家提供服务",
-      "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636174&idx=1&sn=f91437f3bb7b25da03fbcde403c3997c",
-      "bvid": "",
-      "title_key": "minimaxm4国产算力大规模rl现在我们可以继续scale了",
-      "title": "MiniMax M4：国产算力+大规模RL，现在，我们可以继续Scale了",
-      "source": "硅星人",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1REx46NEc4",
-      "bvid": "BV1REx46NEc4",
-      "title_key": "全网最全deepseekharness超详细教程50分钟吃透dsh让superagent给你干活",
-      "title": "【全网最全】 DeepSeek Harness超详细 教程 ！50分钟吃透DSH，让SuperAgent给你干活！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/037/086.htm",
-      "bvid": "",
-      "title_key": "中国电信发布星辰大模型xing41preview基于国产芯片框架完成训练",
-      "title": "中国电信发布星辰大模型 Xing4.1-Preview，基于国产芯片、框架完成训练",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1rv4y167uC",
-      "bvid": "BV1rv4y167uC",
-      "title_key": "workbuddy保姆级教程入门agent或是工作提效听完秒变大神43节付费课内容全公开完整工作流实战技巧全揭秘零基础一小时从入门到精通附资料",
-      "title": "【WorkBuddy保姆级教程】入门 Agent 或是工作提效，听完秒变大神！43节付费课内容全公开，完整工作流+实战技巧全揭秘，零基础一小时从入门到精通！（附资料",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1boqBBEENs",
-      "bvid": "BV1boqBBEENs",
-      "title_key": "1天学会workbuddy彻底解放双手全网最详解workbuddy从安装到实战手把手教你实现办公自动化ai办公天花板",
-      "title": "【1天学会WorkBuddy】彻底解放双手！全网最详解WorkBuddy从安装到实战，手把手教你实现办公自动化， AI 办公天花板！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7713004894899470390",
-      "bvid": "",
-      "title_key": "为什么国产大模型进步放缓了",
-      "title": "为什么国产大模型进步放缓了？",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7714666711487643698",
-      "bvid": "",
-      "title_key": "阶跃step5一手实测这次是真的涨脸啊",
-      "title": "阶跃 Step 5 一手实测，这次是真的涨脸啊。",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636078&idx=1&sn=f4036eb7e0a9ef1a386b7c31bdbb259d",
-      "bvid": "",
-      "title_key": "审美在线成本碾压step5实测平替astra不烧心",
-      "title": "审美在线 + 成本碾压，Step5 实测：平替 Astra，不烧心！",
-      "source": "硅星人",
-      "sent_at": "2026-12-04T19:19:22+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/037/338.htm",
       "bvid": "",
@@ -641,6 +481,86 @@
       "title": "🔥🔥Agent 模式选对了吗！ReAct、Plan-and-Execute、Reflexion，选错了成本直接翻倍",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-10T18:52:32+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1rv4y167uC",
+      "bvid": "BV1rv4y167uC",
+      "title_key": "workbuddy保姆级教程入门agent或是工作提效听完秒变大神43节付费课内容全公开完整工作流实战技巧全揭秘零基础一小时从入门到精通附资料",
+      "title": "【WorkBuddy保姆级教程】入门 Agent 或是工作提效，听完秒变大神！43节付费课内容全公开，完整工作流+实战技巧全揭秘，零基础一小时从入门到精通！（附资料",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7717519268204691494",
+      "bvid": "",
+      "title_key": "刚刚gemini上线nanobanana3太带劲了",
+      "title": "刚刚，Gemini 上线 Nano Banana 3，太带劲了。",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636348&idx=3&sn=970aa330598097637978089b15021811",
+      "bvid": "",
+      "title_key": "连夜实测nanobanana3质感不如chatgpt却把ai生图带入图层时代",
+      "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
+      "source": "硅星人",
+      "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/040/732.htm",
+      "bvid": "",
+      "title_key": "一句话让机器人学会绘画下棋宇树unitreerobotskills技能库开源无需训练模型",
+      "title": "一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills 技能库开源，无需训练模型",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/040/731.htm",
+      "bvid": "",
+      "title_key": "消息称字节预计先推seedance26模型接招阿里happywan",
+      "title": "消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636348&idx=1&sn=8e201896ec8ba00264a7e6282ffeb4b6",
+      "bvid": "",
+      "title_key": "字节跳动就是一个大模型",
+      "title": "字节跳动就是一个大模型",
+      "source": "硅星人",
+      "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7716851878013255714",
+      "bvid": "",
+      "title_key": "我把skill砍到12个agent反而准了",
+      "title": "我把 Skill 砍到 12 个，Agent 反而准了",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1BVEs6LENZ",
+      "bvid": "BV1BVEs6LENZ",
+      "title_key": "2026最新codexcodex保姆级完整教程codex新手保姆级教程最强ai助手从入门到进阶22分钟速通codex附教程文档安装包",
+      "title": "【2026最新Codex】Codex保姆级完整 教程 -Codex新手保姆级 教程 -最强AI助手！从入门到进阶，22分钟速通Codex！【附 教程 文档安装包】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/040/511.htm",
+      "bvid": "",
+      "title_key": "仅用时7个月第10万台吉利ihev产品星瑞lplus下线",
+      "title": "仅用时 7 个月，第 10 万台吉利 i-HEV 产品星瑞 L PLUS 下线",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1REx46NEc4",
+      "bvid": "BV1REx46NEc4",
+      "title_key": "全网最全deepseekharness超详细教程50分钟吃透dsh让superagent给你干活",
+      "title": "【全网最全】 DeepSeek Harness超详细 教程 ！50分钟吃透DSH，让SuperAgent给你干活！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-11T19:49:59+08:00"
     }
   ]
 }
