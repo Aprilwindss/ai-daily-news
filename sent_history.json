@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-11T19:49:59+08:00",
+  "updated_at": "2026-12-12T20:00:10+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/037/338.htm",
-      "bvid": "",
-      "title_key": "anthropic回应openaiai限速倡议仍难以遏制前沿ai风险",
-      "title": "Anthropic 回应 OpenAI“AI 限速”倡议：仍难以遏制前沿 AI 风险",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/037/345.htm",
-      "bvid": "",
-      "title_key": "因ai智能体逃逸问题anthropicopenai双双面临欧盟调查",
-      "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1gYkpzME33",
-      "bvid": "BV1gYkpzME33",
-      "title_key": "在b站就能玩到的爆破和搜打撤点击即玩b站ai创造公开赛",
-      "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1KjoxBoEQJ",
-      "bvid": "BV1KjoxBoEQJ",
-      "title_key": "8分钟搞定claudecode保姆级安装原理真实用法国内直连",
-      "title": "8分钟搞定！Claude Code 保姆级安装+原理+真实用法（国内直连）",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/037/375.htm",
-      "bvid": "",
-      "title_key": "路透社英伟达ceo黄仁勋12月10日将再赴国会作证",
-      "title": "路透社：英伟达 CEO 黄仁勋 12 月 10 日将再赴国会作证",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1VkgK6NEZS",
-      "bvid": "BV1VkgK6NEZS",
-      "title_key": "deepseekharness首发实测入门教程夯爆了梁神我错了",
-      "title": "DeepSeek Harness 首发实测 + 入门 教程 ，夯爆了！梁神我错了",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7714593032323645466",
-      "bvid": "",
-      "title_key": "claudecode团队是如何做代码审查的",
-      "title": "Claude Code 团队是如何做代码审查的",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636174&idx=2&sn=2803a3ade04c70f9758cf9ca67681f43",
-      "bvid": "",
-      "title_key": "我们研究了914家ai公司重新理解了泡沫",
-      "title": "我们研究了914家AI公司，重新理解了泡沫",
-      "source": "硅星人",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7714488902112182323",
-      "bvid": "",
-      "title_key": "anthropic和openai同时宣布放慢下一代模型的训练",
-      "title": "Anthropic 和 OpenAI 同时宣布：放慢下一代模型的训练",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636136&idx=1&sn=c928882c72ebe8ec8fb6f247361c0596",
-      "bvid": "",
-      "title_key": "给ai发一张正式工牌千余家企业试水后豆包工作ai同事来了",
-      "title": "给 AI 发一张正式工牌：千余家企业试水后，豆包工作 AI 同事来了",
-      "source": "硅星人",
-      "sent_at": "2026-12-05T11:53:17+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/037/580.htm",
       "bvid": "",
@@ -561,6 +481,86 @@
       "title": "【全网最全】 DeepSeek Harness超详细 教程 ！50分钟吃透DSH，让SuperAgent给你干活！",
       "source": "B站 AI 科技",
       "sent_at": "2026-12-11T19:49:59+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636523&idx=1&sn=e81a668aefc1992f52b59c1ffbd46cb1",
+      "bvid": "",
+      "title_key": "全面评测gpt63astra和agi的第一次亲密接触",
+      "title": "全面评测GPT-6.3 Astra：和AGI的第一次亲密接触",
+      "source": "硅星人",
+      "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/040/972.htm",
+      "bvid": "",
+      "title_key": "openai核心产品与平台负责人gpt63astra能够根据时间要求调整回答",
+      "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/040/897.htm",
+      "bvid": "",
+      "title_key": "ai额度已重置openai欢庆gpt63astra发布chatgptplus等享3x额度",
+      "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/040/900.htm",
+      "bvid": "",
+      "title_key": "图灵奖得主赫尔曼等超75名专家联名呼吁喊话anthropic和openai向研究人员开放前沿ai模型",
+      "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1vfyczoE7U",
+      "bvid": "BV1vfyczoE7U",
+      "title_key": "盘点外网ai高手的skills解读matt跟土豆姐ai核心思想",
+      "title": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1iRC4zaEni",
+      "bvid": "BV1iRC4zaEni",
+      "title_key": "2026年的主流办公笔记本能够兼顾续航与性能体验吗",
+      "title": "2026年的主流办公笔记本，能够兼顾续航与性能体验吗？",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636443&idx=1&sn=03025c1558253ae06e60f7d15fa3b607",
+      "bvid": "",
+      "title_key": "视频模型们居然进入了libtv时间",
+      "title": "视频模型们居然进入了“ LibTV 时间”",
+      "source": "硅星人",
+      "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7717213995717165098",
+      "bvid": "",
+      "title_key": "dshllmwiki个人知识库应用开发实战三deepseekharness开发llmwiki应用插件应用篇",
+      "title": "DSH+LLM Wiki 个人知识库应用开发实战（三）——DeepSeek Harness 开发 LLM Wiki 应用插件（应用篇）",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7717202523476606976",
+      "bvid": "",
+      "title_key": "用好antigravity事半功倍gemini4跑分对比命令大全黄金命令推荐沙箱hooks定制与避坑实战手册",
+      "title": "用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7716498203596652586",
+      "bvid": "",
+      "title_key": "为什么你用ai开发的产品总是一眼就能被看出来",
+      "title": "为什么你用 AI 开发的产品，总是一眼就能被看出来",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-12T20:00:10+08:00"
     }
   ]
 }
