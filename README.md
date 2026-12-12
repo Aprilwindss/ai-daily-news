@@ -21,7 +21,7 @@ ai-daily-news/
 
 | 来源 | 定位 | 抓取方式 | 说明 |
 | --- | --- | --- | --- |
-| B站 AI 科技 | AI / 智能体 / Claude Code / Agent / Antigravity / Gemini / 教程 / DeepSeek | B站热榜 + 精准标签检索 API | 精准标签过滤与加权，严格剔除 AI 短剧、漫剧、翻唱、鬼畜 |
+| B站 AI 科技 | AI / 智能体 / Claude Code / Agent / Antigravity / Gemini / DeepSeek | B站热榜 + 精准标签检索 API | 聚焦实测与行业讨论，严格剔除教学/教程类视频及 AI 短剧、漫剧、翻唱、鬼畜 |
 | 硅星人 (Silicon Star) | 深度观察 | 硅星人公开 RSS（内置品玩备用降级源） | 硅谷与国内 AI 前沿深度报道，支持 `SILICON_STAR_RSS_URL` 覆盖 |
 | 掘金 · AI / 独立开发 | 开发热议 / Build in Public | 掘金人工智能分类近一周热榜 API | 一线开发者实战讨论，命中 Build in Public 关键词自动加权 |
 | IT之家 · AI | 科技社区热议 | IT之家官方 RSS（AI 过滤） | 国内高活跃科技社区 AI 讨论，保障 4 平台均衡输出 |

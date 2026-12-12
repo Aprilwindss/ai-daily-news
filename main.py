@@ -7,8 +7,8 @@
 1. 第一阶段（近一周热词挖掘）：从 4 大国内直连平台拉取最近 7 天内容池，自动提取本周讨论度最高的
    AI 热点关键词（如 Antigravity、Gemini、Claude Code、Agent、DeepSeek 等）
 2. 第二阶段（热词精准过滤）：基于本周热门关键词对视频与文章进行精准过滤、标签标注与综合排序
-   - B站 AI 科技：按 AI / 智能体 / Claude Code / Agent / Antigravity / Gemini / 教程 / DeepSeek
-     等精准标签筛选科技 UP 主内容，严格剔除 AI 短剧/漫剧/翻唱/鬼畜
+   - B站 AI 科技：按 AI / 智能体 / Claude Code / Agent / Antigravity / Gemini / DeepSeek
+     等精准标签筛选科技 UP 主测评与行业讨论，严格剔除教学/教程类视频及 AI 短剧/漫剧/翻唱/鬼畜
    - 硅星人 (Silicon Star)：硅谷与国内 AI 前沿深度报道
    - 掘金 · AI / 独立开发：国内开发者与独立开发者的实战讨论与复盘
    - IT之家 · AI 热议：国内高活跃科技社区 AI 热点讨论
@@ -211,27 +211,53 @@ BILI_TAG_RULES: tuple[tuple[tuple[str, ...], str, float], ...] = (
     (("智能体",), "智能体", 14.0),
     (("agent", "agents", "openclaw", "manus"), "Agent", 14.0),
     (("claude", "anthropic"), "Claude", 13.0),
-    (("教程", "保姆级", "手把手", "入门", "实战", "搭建", "部署", "工作流"), "教程", 13.0),
     (("cursor", "windsurf", "trae", "vibe coding", "codex", "ai编程"), "AI编程", 12.0),
     (("mcp", "rag", "skill", "skills", "dify", "coze", "n8n"), "MCP/工作流", 12.0),
-    (("测评", "实测", "评测", "横评", "上手", "对比"), "测评", 11.0),
-    (("对话", "访谈", "专访", "播客", "对谈", "圆桌"), "行业对话", 11.0),
+    (("测评", "实测", "评测", "横评", "上手", "对比"), "测评", 12.0),
+    (("对话", "访谈", "专访", "播客", "对谈", "圆桌"), "行业对话", 12.0),
     (("openai", "gpt", "chatgpt", "sora"), "OpenAI", 11.0),
     (("qwen", "千问", "通义", "kimi", "豆包", "智谱", "glm", "大模型"), "大模型", 10.0),
     (("ai", "人工智能"), "AI", 8.0),
 )
 
-# B站精准搜索补充的标签词（在热榜之外补充精准高热视频，遇到风控会自动快速跳过）
+# B站精准搜索补充的标签词（聚焦实测、前沿动态与行业讨论，不搜索教学类视频）
 BILI_SEARCH_TAGS = (
-    "Claude Code 教程",
+    "Claude Code 实测",
     "Antigravity AI",
     "Gemini 实测",
     "AI 智能体 Agent",
-    "DeepSeek 教程",
+    "DeepSeek 实测",
 )
 
-# B站严格排除词：过滤 AI 短剧、漫剧、翻唱、鬼畜、纯娱乐整活等非科技内容
+# B站严格排除词（标题+简介命中即过滤）：过滤教学/教程类视频及 AI 短剧、漫剧、翻唱、鬼畜、整活
 BILI_EXCLUDE_KEYWORDS = (
+    # 教学 / 教程 / 课程类屏蔽词
+    "教程",
+    "教学",
+    "保姆级",
+    "手把手",
+    "零基础",
+    "0基础",
+    "入门到精通",
+    "从入门到",
+    "新手入门",
+    "小白入门",
+    "入门指南",
+    "全套课程",
+    "系统课",
+    "视频课",
+    "实战课",
+    "实操课",
+    "公开课",
+    "训练营",
+    "培训班",
+    "网课",
+    "速成课",
+    "一节课",
+    "教学视频",
+    "教你如何",
+    "手把手教",
+    # AI 短剧 / 娱乐整活类屏蔽词
     "短剧",
     "漫剧",
     "微短剧",
@@ -275,6 +301,30 @@ BILI_EXCLUDE_KEYWORDS = (
     "末世",
     "甜宠",
     "mv",
+)
+
+# B站标题级教学类屏蔽词（仅检查标题，避免误杀正经测评视频简介里的顺口提及）
+BILI_TITLE_TUTORIAL_KEYWORDS = (
+    "入门",
+    "小白",
+    "课程",
+    "教你",
+    "怎么用",
+    "怎么安装",
+    "如何安装",
+    "如何部署",
+    "安装指南",
+    "配置指南",
+    "使用指南",
+    "新手必看",
+    "基础篇",
+    "进阶篇",
+    "第1讲",
+    "第一讲",
+    "第1课",
+    "第一课",
+    "tutorial",
+    "course",
 )
 
 # B站允许的科技/知识类分区关键词
@@ -484,7 +534,6 @@ CN_TOPIC_TERMS = (
     "推理模型",
     "微调",
     "独立开发",
-    "教程",
     "提示词",
 )
 
@@ -661,15 +710,18 @@ def match_bili_video_tags(
     from_search: bool = False,
 ) -> tuple[bool, str, float]:
     """
-    按照 B站新设定的精准标签（AI、智能体、Claude Code、Agent、Antigravity、Gemini、教程、DeepSeek 等）
-    筛选科技 UP 主视频，并严格排除 AI 短剧/漫剧/翻唱/鬼畜。
-    返回：(是否通过, 视频展示标签如 "Antigravity · 教程", 加权分)
+    按照 B站精准标签（AI、智能体、Claude Code、Agent、Antigravity、Gemini、DeepSeek、测评、行业对话等）
+    筛选科技 UP 主视频，并严格排除教学/教程类视频及 AI 短剧/漫剧/翻唱/鬼畜。
+    返回：(是否通过, 视频展示标签如 "Antigravity · Gemini", 加权分)
     """
+    title_low = (title or "").lower()
     combined_raw = f"{title} {desc}"
     combined_low = combined_raw.lower()
 
-    # 1. 黑名单一票否决：排除 AI 短剧、漫剧、翻唱、鬼畜、整活等
+    # 1. 黑名单一票否决：排除教学/教程/课程类视频及 AI 短剧、漫剧、翻唱、鬼畜、整活等
     if any(bad in combined_low for bad in BILI_EXCLUDE_KEYWORDS):
+        return False, "", 0.0
+    if any(bad in title_low for bad in BILI_TITLE_TUTORIAL_KEYWORDS):
         return False, "", 0.0
 
     # 2. 按优先级匹配 B站精准标签
@@ -696,13 +748,13 @@ def match_bili_video_tags(
     if not matched_labels:
         return False, "", 0.0
 
-    # 如果只泛泛命中了 "AI" 或 "教程"，要求落在科技/知识核心分区内，避免杂项混入
+    # 如果只泛泛命中了 "AI"，要求落在科技/知识核心分区内，避免杂项混入
     in_tech_zone = any(zone in (tname or "") for zone in BILI_ALLOWED_TNAMES)
-    specific_tags = [lb for lb in matched_labels if lb not in ("AI", "教程")]
+    specific_tags = [lb for lb in matched_labels if lb != "AI"]
     if not from_search and not specific_tags and not in_tech_zone:
         return False, "", 0.0
 
-    # 组合最多 2 个核心标签展示在卡片上（如 "Claude Code · 教程" / "Gemini · 测评" / "智能体 · Agent"）
+    # 组合最多 2 个核心标签展示在卡片上（如 "Antigravity · Gemini" / "Claude Code · 测评" / "智能体 · Agent"）
     display_category = " · ".join(matched_labels[:2])
     if len(matched_labels) >= 2:
         bonus += 4.0
