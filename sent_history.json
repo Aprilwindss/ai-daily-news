@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-12T20:00:10+08:00",
+  "updated_at": "2026-12-13T17:49:39+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/037/580.htm",
-      "bvid": "",
-      "title_key": "马斯克在线急租现成的英伟达gb300算力专供grok推理",
-      "title": "马斯克在线急租现成的英伟达 GB300 算力，专供 Grok 推理",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/037/599.htm",
-      "bvid": "",
-      "title_key": "anthropic数学家借助claude攻克黎曼猜想百万美元奖金该给谁成难题",
-      "title": "Anthropic 数学家借助 Claude 攻克黎曼猜想，百万美元奖金该给谁成难题",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/037/562.htm",
-      "bvid": "",
-      "title_key": "anthropic和openai联合声明尚未发布的模型找到互联网加密算法漏洞强烈支持加快转向后量子密码学",
-      "title": "Anthropic 和 OpenAI 联合声明：尚未发布的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1xwVr6FEh4",
-      "bvid": "BV1xwVr6FEh4",
-      "title_key": "全748集目前b站最全最细的aiagent开发零基础教程2026最新版包含所有干货七天就能从小白到大神少走99的弯路学完即就业带你玩转ai",
-      "title": "【全748集】目前B站最全最细的 AI Agent 开发零基础教程，2026最新版，包含所有干货！七天就能从小白到大神！少走99%的弯路！学完即就业，带你玩转 AI ！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7714541774019067930",
-      "bvid": "",
-      "title_key": "sensenovau16python部署实战从环境准备到生成第一张图",
-      "title": "SenseNova U1.6 Python 部署实战：从环境准备到生成第一张图",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636269&idx=1&sn=ef7e448d4a1860fda38fd849599bbc93",
-      "bvid": "",
-      "title_key": "xai华人联创创业要让ai预测未来先造个时光机出来",
-      "title": "xAI华人联创创业：要让AI预测未来，先造个“时光机”出来",
-      "source": "硅星人",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV12QPme7EN9",
-      "bvid": "BV12QPme7EN9",
-      "title_key": "摆脱卡顿deepseek全网最全的实战技巧建议收藏",
-      "title": "【摆脱卡顿】 DeepSeek 全网最全的实战技巧！建议收藏～",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1NGf2YtE8r",
-      "bvid": "BV1NGf2YtE8r",
-      "title_key": "deepseekr1推理模型完全本地部署保姆级教程断网运行无惧隐私威胁大语言模型推理时调参cpugpu混合推理32b轻松本地部署",
-      "title": "DeepSeek R1 推理模型 完全本地部署 保姆级 教程 断网运行 无惧隐私威胁 大语言模型推理时调参 CPU GPU 混合推理 32B 轻松本地部署",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636269&idx=2&sn=88e71c707ed0db4990a9a772dba226dc",
-      "bvid": "",
-      "title_key": "每个月上千元的账单把大学生分成了三六九等",
-      "title": "每个月上千元的账单，把大学生分成了三六九等。。。",
-      "source": "硅星人",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7715275686121914377",
-      "bvid": "",
-      "title_key": "用googleantigravity踩遍登录和环境坑后我开源了个30秒只读体检脚本agentskill",
-      "title": "用 Google Antigravity 踩遍登录和环境坑后，我开源了个 30 秒只读体检脚本 + Agent Skill",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-06T11:33:53+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/037/853.htm",
       "bvid": "",
@@ -561,6 +481,86 @@
       "title": "为什么你用 AI 开发的产品，总是一眼就能被看出来",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-12T20:00:10+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1eZCfzSEyt",
+      "bvid": "BV1eZCfzSEyt",
+      "title_key": "恭喜openai重回陆地神仙境gpt63astra深度实测",
+      "title": "恭喜 OpenAI，重回陆地神仙境！GPT-6.3 Astra 深度实测！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-13T17:49:39+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/041/108.htm",
+      "bvid": "",
+      "title_key": "deepseekkimiminimax等多家大模型厂商与华为昇腾达成合作",
+      "title": "DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-13T17:49:39+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/041/165.htm",
+      "bvid": "",
+      "title_key": "20分钟搓出王者荣耀基本战斗系统全有猎豹移动傅盛自曝特别兴奋已全面换成gpt63在用",
+      "title": "20 分钟搓出《王者荣耀》、基本战斗系统全有：猎豹移动傅盛自曝“特别兴奋”，已全面换成 GPT-6.3 在用",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-13T17:49:39+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7717966830875017266",
+      "bvid": "",
+      "title_key": "为什么全网都在刷gpt63astra3倍额度成本降九成我拿codex实测了4场硬仗",
+      "title": "为什么全网都在刷 GPT-6.3 Astra？3 倍额度、成本降九成，我拿 Codex 实测了 4 场硬仗！",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-13T17:49:39+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/041/190.htm",
+      "bvid": "",
+      "title_key": "仙工智能叶杨笙具身智能不等chatgpt时刻先把机器人放进真实场景",
+      "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-13T17:49:39+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1V4yAztEpq",
+      "bvid": "BV1V4yAztEpq",
+      "title_key": "这就是世界第一模型",
+      "title": "这就是《世界第一》模型",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-13T17:49:39+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7717880494365818943",
+      "bvid": "",
+      "title_key": "openai发布gpt63as",
+      "title": "OpenAI 发布 GPT-6.3 As",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-13T17:49:39+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1kQ93YLE1e",
+      "bvid": "BV1kQ93YLE1e",
+      "title_key": "微信接入deepseek实测后我失眠到凌晨5点",
+      "title": "微信接入 deepseek ， 实测 后我失眠到凌晨5点！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-13T17:49:39+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636523&idx=2&sn=81701dbdbb8e254600759066d422028c",
+      "bvid": "",
+      "title_key": "写在signature27评测之前moto蛰伏多年后的暴力美学",
+      "title": "写在 Signature 27 评测之前： moto 蛰伏多年后的“暴力美学”",
+      "source": "硅星人",
+      "sent_at": "2026-12-13T17:49:39+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636443&idx=3&sn=bdce6db193259a42207e46ff04cb1797",
+      "bvid": "",
+      "title_key": "火了半年的rsi还撑不起一门生意",
+      "title": "火了半年的RSI，还撑不起一门生意",
+      "source": "硅星人",
+      "sent_at": "2026-12-13T17:49:39+08:00"
     }
   ]
 }
