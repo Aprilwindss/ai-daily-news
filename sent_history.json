@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-14T18:17:23+08:00",
+  "updated_at": "2026-12-16T00:17:19+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/038/563.htm",
-      "bvid": "",
-      "title_key": "kimicode桌面版官宣内置浏览器用户能看到智能体在做什么并随时接管",
-      "title": "Kimi Code 桌面版官宣内置浏览器：用户能看到智能体在做什么，并随时接管",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/038/609.htm",
-      "bvid": "",
-      "title_key": "openai首款ai硬件曝光甜甜圈造型围绕chatgptdots打造",
-      "title": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1rv7A6oEeP",
-      "bvid": "BV1rv7A6oEeP",
-      "title_key": "2026版langchain教程langchain快速入门agent智能体rag项目实战",
-      "title": "2026版LangChain教程，langchain快速入门， Agent智能体 rag项目实战",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/038/545.htm",
-      "bvid": "",
-      "title_key": "消息称蚂蚁整合灵光阿宝加码个人智能体",
-      "title": "消息称蚂蚁整合灵光阿宝，加码个人智能体",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7715483987427246122",
-      "bvid": "",
-      "title_key": "harnessengineering在agent优先的世界中用好codex",
-      "title": "Harness Engineering：在 Agent 优先的世界中用好 Codex",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636294&idx=2&sn=346149c33a3011bbc397c8473852846d",
-      "bvid": "",
-      "title_key": "openai被困在增长里",
-      "title": "OpenAI被困在增长里",
-      "source": "硅星人",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7716000771234611226",
-      "bvid": "",
-      "title_key": "停更半年从前端转到agent的真实经历与思考",
-      "title": "停更半年，从前端转到 Agent 的真实经历与思考",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1tCkSzLEQy",
-      "bvid": "BV1tCkSzLEQy",
-      "title_key": "厉娜再提经济损失许飞画地为牢友情综艺为何变成审判庭后会友期雪山对谈深度分析",
-      "title": "厉娜再提经济损失，许飞画地为牢？友情综艺为何变成审判庭？《后会友期》雪山对谈深度分析",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636294&idx=1&sn=9dd22ed3050d3d3ff5b29deb22911a27",
-      "bvid": "",
-      "title_key": "ai办公无新事",
-      "title": "AI办公无新事",
-      "source": "硅星人",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7715492239975350307",
-      "bvid": "",
-      "title_key": "workbuddy零基础实战指南搭建你的本地ai智能体工作台",
-      "title": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-08T15:55:36+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/039/119.htm",
       "bvid": "",
@@ -561,6 +481,86 @@
       "title": "视频生成，也有了“御三家”",
       "source": "硅星人",
       "sent_at": "2026-12-14T18:17:23+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/042/501.htm",
+      "bvid": "",
+      "title_key": "openai2027年将成为智能体企业元年",
+      "title": "OpenAI：2027 年将成为智能体企业元年",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636632&idx=1&sn=2b1b921de21a62b726fabdbbadf76332",
+      "bvid": "",
+      "title_key": "也许是我疯了但gpt63astra似乎真的偷刷了我的benchmark",
+      "title": "也许是我疯了，但GPT-6.3 Astra 似乎真的偷刷了我的benchmark",
+      "source": "硅星人",
+      "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/042/492.htm",
+      "bvid": "",
+      "title_key": "谷歌向全球免费用户开放geminilive高级ai智能体功能支持多任务并行执行结束对话后仍可后台工作",
+      "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ommfzwEDw",
+      "bvid": "BV1ommfzwEDw",
+      "title_key": "首先我对deepseekv41flash1214毫无意见其次我要pro模型",
+      "title": "首先我对Deepseek V4.1 Flash 1214 毫无意见，其次我要Pro模型！！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636637&idx=2&sn=848bbf27e4b2141af2fd9bd81b4efd5a",
+      "bvid": "",
+      "title_key": "用了几天chatgpt的dot我发现它最好用的地方跟muse和小豆完全不一样",
+      "title": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样",
+      "source": "硅星人",
+      "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/042/490.htm",
+      "bvid": "",
+      "title_key": "甲骨文提前交付openai超级数据中心预计2028财年下半年现金流转正",
+      "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1btH36uEru",
+      "bvid": "BV1btH36uEru",
+      "title_key": "为什么你的deepseek和别人不一样实测揭秘",
+      "title": "为什么你的DeepSeek，和别人不一样？【实测揭秘】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719030146166669339",
+      "bvid": "",
+      "title_key": "tibo说的对gpt63astra建模真强",
+      "title": "Tibo说的对，GPT6.3Astra建模真强！",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719077815522181156",
+      "bvid": "",
+      "title_key": "codex63astra最新焚诀快快快快快快",
+      "title": "Codex（6.3 Astra）最新焚诀，快快快快快快。",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1KFrYY7ErP",
+      "bvid": "BV1KFrYY7ErP",
+      "title_key": "一条全解deepseek低成本做出顶级ai的神秘东方力量实测详解影响分析",
+      "title": "一条全解 DeepSeek ：低成本做出顶级AI的神秘东方力量【 实测 |详解|影响分析】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-16T00:17:19+08:00"
     }
   ]
 }
