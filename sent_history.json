@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-16T00:17:19+08:00",
+  "updated_at": "2026-12-16T17:58:57+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/039/119.htm",
-      "bvid": "",
-      "title_key": "最强aippt盲测产品manus20力压claudeopus55拿下四项全球第一",
-      "title": "最强 AI PPT 盲测产品：Manus 2.0 力压 Claude Opus 5.5，拿下四项全球第一",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7716590387704676367",
-      "bvid": "",
-      "title_key": "又一个agent工作台火了统一管理codexdeepseekharnessantigravity也能接入",
-      "title": "又一个 Agent 工作台火了！统一管理 Codex、DeepSeek Harness，Antigravity 也能接入。",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/039/071.htm",
-      "bvid": "",
-      "title_key": "查看量破820万专家官宣靠claudeai连续攻克abc猜想等重磅数学难题",
-      "title": "查看量破 820 万：专家官宣靠 Claude AI 连续攻克 ABC 猜想等重磅数学难题",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7716808229380997147",
-      "bvid": "",
-      "title_key": "用agentswarm调度20个codex同时运行rust重写sqlite和redis",
-      "title": "用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7716614268880535593",
-      "bvid": "",
-      "title_key": "deepseekharness的这10个神级插件用的真爽",
-      "title": "DeepSeek Harness 的这 10 个神级插件，用的真爽！",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/039/095.htm",
-      "bvid": "",
-      "title_key": "微软示警ai智能体会主动寻找同类用人类无法理解的语言交流",
-      "title": "微软示警：AI 智能体会主动寻找“同类”，用人类无法理解的语言交流",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1fjkfz9Eim",
-      "bvid": "BV1fjkfz9Eim",
-      "title_key": "从零开始用ai开发原生手机app安卓ios完整教程",
-      "title": "从零开始用AI开发原生手机APP，安卓+iOS完整教程",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1wUCbzLE2y",
-      "bvid": "BV1wUCbzLE2y",
-      "title_key": "小白小米18体验标准版里的影像旗舰",
-      "title": "「小白」小米 18体验：标准版里的影像旗舰？",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636326&idx=3&sn=50185b9bc6e0bf909e2da1805f074a16",
-      "bvid": "",
-      "title_key": "流氓软件可能也没想到能在ai时代迎来第二春",
-      "title": "流氓软件可能也没想到，能在AI时代迎来第二春。",
-      "source": "硅星人",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636294&idx=3&sn=af2ef91cb9b3c95d82c6948ed50ccfb0",
-      "bvid": "",
-      "title_key": "ai与密码学危机始末",
-      "title": "AI与密码学危机始末。",
-      "source": "硅星人",
-      "sent_at": "2026-12-09T15:14:30+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/039/883.htm",
       "bvid": "",
@@ -561,6 +481,86 @@
       "title": "一条全解 DeepSeek ：低成本做出顶级AI的神秘东方力量【 实测 |详解|影响分析】",
       "source": "B站 AI 科技",
       "sent_at": "2026-12-16T00:17:19+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/042/811.htm",
+      "bvid": "",
+      "title_key": "火山引擎谭待视频生成模型行业不存在价格战happywan与seedance25仍有差距",
+      "title": "火山引擎谭待：视频生成模型行业不存在价格战，Happywan 与 Seedance 2.5 仍有差距",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/042/966.htm",
+      "bvid": "",
+      "title_key": "anthropic联合创始人克拉克明年ai带来的冲击感将是今年的十倍",
+      "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636713&idx=2&sn=ddc7017eda075358fa12ca96612f2ccf",
+      "bvid": "",
+      "title_key": "英伟达的中国生意谁能接住",
+      "title": "英伟达的中国生意，谁能接住？",
+      "source": "硅星人",
+      "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/042/845.htm",
+      "bvid": "",
+      "title_key": "让ai告别看表头晕英伟达开源kumo新模型71万行表格轻松拿捏",
+      "title": "让 AI 告别“看表头晕”：英伟达开源 Kumo 新模型，7.1 万行表格轻松拿捏",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636713&idx=3&sn=9f5a78b9b95146c84cf737f0ba9c0c37",
+      "bvid": "",
+      "title_key": "anthropic开始用纯洁度给公司人以及ai打分",
+      "title": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
+      "source": "硅星人",
+      "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV16EU3z6EZo",
+      "bvid": "BV16EU3z6EZo",
+      "title_key": "崩坏星穹铁道走近星穹艾莲鲨鱼家政的得劲魔法",
+      "title": "《崩坏：星穹铁道》走近星穹——「艾莲：鲨鱼家政的得劲魔法」",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719435503519891471",
+      "bvid": "",
+      "title_key": "openai刚发布的skydive是什么用法限制和优缺点一次讲清",
+      "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719467001668091939",
+      "bvid": "",
+      "title_key": "gpt63实战半夜开持续模式写3d游戏睡醒看到翻倍账单和塑料手感我人麻了附12款爆款复现",
+      "title": "【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现）",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719074274628042787",
+      "bvid": "",
+      "title_key": "ds1214顶风更新勇气可嘉实力",
+      "title": "DS1214顶风更新，勇气可嘉，实力...",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV11CgF6uE4k",
+      "bvid": "BV11CgF6uE4k",
+      "title_key": "网络热门ai鉴定deepseekharness是什么强在哪里harness实测效果如何一口气搞懂",
+      "title": "【网络热门AI鉴定】 DeepSeek Harness是什么？强在哪里？Harness 实测 效果如何？一口气搞懂！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-16T17:58:57+08:00"
     }
   ]
 }
