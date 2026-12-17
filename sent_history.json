@@ -1,6 +1,6 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-16T17:58:57+08:00",
+  "updated_at": "2026-12-17T10:53:22+08:00",
   "items": [
     {
       "url": "https://www.ithome.com/1/039/883.htm",
@@ -561,6 +561,86 @@
       "title": "【网络热门AI鉴定】 DeepSeek Harness是什么？强在哪里？Harness 实测 效果如何？一口气搞懂！",
       "source": "B站 AI 科技",
       "sent_at": "2026-12-16T17:58:57+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/043/240.htm",
+      "bvid": "",
+      "title_key": "openai电脑操作ai工具skydive破圈控制宇树机器人37秒把可乐放进抽屉",
+      "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/043/225.htm",
+      "bvid": "",
+      "title_key": "openaiskydive刚发就被逆向自己破解自己30分钟搓出开源平替",
+      "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/043/207.htm",
+      "bvid": "",
+      "title_key": "openai更多网站放行chatgpt智能体头部站点屏蔽率降幅超一半",
+      "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV16C7N6FEcG",
+      "bvid": "BV16C7N6FEcG",
+      "title_key": "codexforcad4种codex接入cad方式从mcp到skill实测计算画图改图的ai全流程适用openclaw和claudecode",
+      "title": "【Codex for CAD】4种Codex接入CAD方式！从MCP到Skill， 实测 计算+画图+改图的AI全流程，适用OpenClaw和 Claude Code",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719437342503534618",
+      "bvid": "",
+      "title_key": "强github72万star开源神器一行命令让所有软件都能被ai接管",
+      "title": "强！GitHub 7.2万 star 开源神器，一行命令让所有软件都能被AI接管！",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636713&idx=1&sn=aa92c0bdef97b61a11a39acdbd669570",
+      "bvid": "",
+      "title_key": "可灵卷动画pixverse卷速度怎么谁赢联合首发的libtv都在",
+      "title": "可灵卷动画， PixVerse卷速度：怎么谁赢，联合首发的LibTV 都在？",
+      "source": "硅星人",
+      "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719401527127916598",
+      "bvid": "",
+      "title_key": "skill路由优化agent选错skill时如何用归因驱动description自进化",
+      "title": "Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636637&idx=3&sn=f043b9dcb230f818255b735d1f5e7525",
+      "bvid": "",
+      "title_key": "置身a内",
+      "title": "置身A内",
+      "source": "硅星人",
+      "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636632&idx=2&sn=b0a62f23d30fea7ba771bc0c136fa160",
+      "bvid": "",
+      "title_key": "2026年打工人给ai烧了多少钱",
+      "title": "2026年，打工人给AI烧了多少钱？",
+      "source": "硅星人",
+      "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV16xFaeLEFo",
+      "bvid": "BV16xFaeLEFo",
+      "title_key": "deepseekr1的7大隐藏提问技巧可能90的人用错了",
+      "title": "Deepseek R1的7大隐藏提问技巧，可能90%的人用错了",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-17T10:53:22+08:00"
     }
   ]
 }
