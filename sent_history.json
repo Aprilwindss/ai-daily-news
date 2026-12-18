@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-17T10:53:22+08:00",
+  "updated_at": "2026-12-18T09:49:22+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/039/883.htm",
-      "bvid": "",
-      "title_key": "谷歌aiultra开放openclaw等第三方智能体接入试点不占用antigravity额度支持gemini4四款模型",
-      "title": "谷歌 AI Ultra 开放 OpenClaw 等第三方智能体接入试点：不占用 Antigravity 额度，支持 Gemini 4 四款模型",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1CRCvzeEaD",
-      "bvid": "BV1CRCvzeEaD",
-      "title_key": "ai圈裂开googleantigravity更新核弹修复systemproxy忽略问题瘫坐在椅子上仿佛看到tun模式爆炸",
-      "title": "AI 圈裂开！Google Antigravity 更新核弹：修复 system proxy 忽略问题！🐱瘫坐在椅子上，仿佛看到 TUN 模式爆炸！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636382&idx=2&sn=f0a95d193e9a2ad4634ed3e1997c3aa7",
-      "bvid": "",
-      "title_key": "地瓜的野心从agenticmaking到机器人的cuda",
-      "title": "地瓜的野心：从Agentic Making到机器人的CUDA",
-      "source": "硅星人",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636348&idx=2&sn=1460c62ae1b685637f1f82b5c380573a",
-      "bvid": "",
-      "title_key": "大模型公司杀入具身大脑的剧本变了",
-      "title": "大模型公司杀入，具身大脑的剧本变了",
-      "source": "硅星人",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636382&idx=3&sn=94a0a470c32c3fa3435480c3954b2ccd",
-      "bvid": "",
-      "title_key": "12个月人类烧掉3130万亿token",
-      "title": "12个月，人类“烧掉”3130万亿Token",
-      "source": "硅星人",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/040/041.htm",
-      "bvid": "",
-      "title_key": "deepseek被曝正寻求2500亿美元ipo估值计划春节前递交上市申请2027年冲刺科创板",
-      "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/039/890.htm",
-      "bvid": "",
-      "title_key": "谷歌gemininotebook升级gemini4模型幻觉减少93",
-      "title": "谷歌 Gemini Notebook 升级 Gemini 4 模型，幻觉减少 93%",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1oMCizREBC",
-      "bvid": "BV1oMCizREBC",
-      "title_key": "近期新剧测评太子还是太监社恐还是弱智国产剧请给我一个准确的答案",
-      "title": "近期新剧测评：太子还是太监？社恐还是弱智？国产剧请给我一个准确的答案",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7715678521902186505",
-      "bvid": "",
-      "title_key": "workbuddy固然很香但豆姐她免费呀",
-      "title": "WorkBuddy 固然很香，但豆姐她免费呀",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7716496930676244521",
-      "bvid": "",
-      "title_key": "agent模式选对了吗reactplanandexecutereflexion选错了成本直接翻倍",
-      "title": "🔥🔥Agent 模式选对了吗！ReAct、Plan-and-Execute、Reflexion，选错了成本直接翻倍",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-10T18:52:32+08:00"
-    },
     {
       "url": "https://www.bilibili.com/video/BV1rv4y167uC",
       "bvid": "BV1rv4y167uC",
@@ -641,6 +561,86 @@
       "title": "Deepseek R1的7大隐藏提问技巧，可能90%的人用错了",
       "source": "B站 AI 科技",
       "sent_at": "2026-12-17T10:53:22+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636825&idx=2&sn=65da783c8b55f32f909c733d06636928",
+      "bvid": "",
+      "title_key": "给奇观降降温关于gpt63astra和skydive的13点冷思考",
+      "title": "给奇观降降温：关于 GPT-6.3 Astra和Skydive的13点冷思考",
+      "source": "硅星人",
+      "sent_at": "2026-12-18T09:49:22+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/043/801.htm",
+      "bvid": "",
+      "title_key": "本地跑大模型提速16倍谷歌联手英伟达苹果英特尔打通全平台ai算力",
+      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-18T09:49:22+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/043/817.htm",
+      "bvid": "",
+      "title_key": "安卓版openaiskydive登场01秒听懂指令ai可看菜单找最便宜拉面",
+      "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-18T09:49:22+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/043/831.htm",
+      "bvid": "",
+      "title_key": "开发者推出reflex2warp项目任何支持dlss的dx12单机游戏都有机会用上英伟达reflex2framewarp功能",
+      "title": "开发者推出 reflex2warp 项目，任何支持 DLSS 的 DX12 单机游戏都有机会用上英伟达 Reflex 2 Frame Warp 功能",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-18T09:49:22+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636792&idx=1&sn=e305c3da02488836f86721b0e95f4b13",
+      "bvid": "",
+      "title_key": "群核要捅破物理ai的那层窗户纸",
+      "title": "群核要捅破物理AI的那层窗户纸",
+      "source": "硅星人",
+      "sent_at": "2026-12-18T09:49:22+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1K8mSzXEfy",
+      "bvid": "BV1K8mSzXEfy",
+      "title_key": "对对子战神2026",
+      "title": "⚡对 对 子 战 神 2026⚡",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-18T09:49:22+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1XnUAzKETy",
+      "bvid": "BV1XnUAzKETy",
+      "title_key": "鲁豫对话张家齐十米台上的月亮会照向更远的地方陈鲁豫慢谈ep30视频播客",
+      "title": "鲁豫对话张家齐：十米台上的月亮，会照向更远的地方 | 陈鲁豫·慢谈EP30【视频播客】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-18T09:49:22+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719089686044246050",
+      "bvid": "",
+      "title_key": "3分钟看懂deepseek1214昇腾混训耗时减半但差距也确实存在",
+      "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-18T09:49:22+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719335441975410728",
+      "bvid": "",
+      "title_key": "连合规卡也停了英伟达暂停对华交付四款ai显卡",
+      "title": "连合规卡也停了？英伟达暂停对华交付四款 AI 显卡",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-18T09:49:22+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7719503864631115811",
+      "bvid": "",
+      "title_key": "解除智能体框架的束缚",
+      "title": "解除智能体框架的束缚",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-18T09:49:22+08:00"
     }
   ]
 }
