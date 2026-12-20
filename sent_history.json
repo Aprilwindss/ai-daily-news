@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-19T09:45:06+08:00",
+  "updated_at": "2026-12-20T09:29:04+08:00",
   "items": [
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636523&idx=1&sn=e81a668aefc1992f52b59c1ffbd46cb1",
-      "bvid": "",
-      "title_key": "全面评测gpt63astra和agi的第一次亲密接触",
-      "title": "全面评测GPT-6.3 Astra：和AGI的第一次亲密接触",
-      "source": "硅星人",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/040/972.htm",
-      "bvid": "",
-      "title_key": "openai核心产品与平台负责人gpt63astra能够根据时间要求调整回答",
-      "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/040/897.htm",
-      "bvid": "",
-      "title_key": "ai额度已重置openai欢庆gpt63astra发布chatgptplus等享3x额度",
-      "title": "AI 额度已重置：OpenAI 欢庆 GPT-6.3 Astra 发布，ChatGPT Plus 等享 3x 额度",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/040/900.htm",
-      "bvid": "",
-      "title_key": "图灵奖得主赫尔曼等超75名专家联名呼吁喊话anthropic和openai向研究人员开放前沿ai模型",
-      "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1vfyczoE7U",
-      "bvid": "BV1vfyczoE7U",
-      "title_key": "盘点外网ai高手的skills解读matt跟土豆姐ai核心思想",
-      "title": "盘点外网AI高手的Skills，解读Matt跟土豆姐AI核心思想",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1iRC4zaEni",
-      "bvid": "BV1iRC4zaEni",
-      "title_key": "2026年的主流办公笔记本能够兼顾续航与性能体验吗",
-      "title": "2026年的主流办公笔记本，能够兼顾续航与性能体验吗？",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636443&idx=1&sn=03025c1558253ae06e60f7d15fa3b607",
-      "bvid": "",
-      "title_key": "视频模型们居然进入了libtv时间",
-      "title": "视频模型们居然进入了“ LibTV 时间”",
-      "source": "硅星人",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7717213995717165098",
-      "bvid": "",
-      "title_key": "dshllmwiki个人知识库应用开发实战三deepseekharness开发llmwiki应用插件应用篇",
-      "title": "DSH+LLM Wiki 个人知识库应用开发实战（三）——DeepSeek Harness 开发 LLM Wiki 应用插件（应用篇）",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7717202523476606976",
-      "bvid": "",
-      "title_key": "用好antigravity事半功倍gemini4跑分对比命令大全黄金命令推荐沙箱hooks定制与避坑实战手册",
-      "title": "用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7716498203596652586",
-      "bvid": "",
-      "title_key": "为什么你用ai开发的产品总是一眼就能被看出来",
-      "title": "为什么你用 AI 开发的产品，总是一眼就能被看出来",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-12T20:00:10+08:00"
-    },
     {
       "url": "https://www.bilibili.com/video/BV1eZCfzSEyt",
       "bvid": "BV1eZCfzSEyt",
@@ -641,6 +561,86 @@
       "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-19T09:45:06+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/044/664.htm",
+      "bvid": "",
+      "title_key": "perplexity为苹果mac版客户端上线engineering编程智能体支持一键导入codex与claudecode配置",
+      "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-20T09:29:04+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/044/649.htm",
+      "bvid": "",
+      "title_key": "openai承认gpt63astra更容易在该停手时继续行动网传其能还原碎纸文件猜出手机解锁密码",
+      "title": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-20T09:29:04+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/044/632.htm",
+      "bvid": "",
+      "title_key": "openaigpt63astra学会汽修了听声就能修",
+      "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-20T09:29:04+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1F3UtzJEwB",
+      "bvid": "BV1F3UtzJEwB",
+      "title_key": "这才是斗战胜佛10个小时一个人ai一部8分钟的国风动画ai全民制作人",
+      "title": "这才是！斗战胜佛 | 10个小时+一个人+AI=一部8分钟的国风动画【ai全民制作人】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-20T09:29:04+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1pHUizyEFQ",
+      "bvid": "BV1pHUizyEFQ",
+      "title_key": "ai视频又变天了视频模型御三家扎堆更新哪家强",
+      "title": "AI视频又变天了？视频模型御三家扎堆更新，哪家强",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-20T09:29:04+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636931&idx=2&sn=3f87570c1eb3d883ebf0e74b4f4c901d",
+      "bvid": "",
+      "title_key": "刚封神就降智大模型为什么总在反复横跳",
+      "title": "刚封神就降智，大模型为什么总在反复横跳？",
+      "source": "硅星人",
+      "sent_at": "2026-12-20T09:29:04+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636825&idx=1&sn=6977676e81395944e89898e2c7892275",
+      "bvid": "",
+      "title_key": "在被低估的aicoding赛道里藏着最被低估的阿里",
+      "title": "在被低估的AI Coding赛道里，藏着最被低估的阿里",
+      "source": "硅星人",
+      "sent_at": "2026-12-20T09:29:04+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7720133947695530024",
+      "bvid": "",
+      "title_key": "太强了狂揽18万starorca这个开源工具同时让多aiagent组队帮你干活",
+      "title": "太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-20T09:29:04+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7720206215183220774",
+      "bvid": "",
+      "title_key": "vibecoding做小游戏上线篇真正的瓶颈在38天备案和严格审核",
+      "title": "vibe coding 做小游戏上线篇：真正的瓶颈在 38 天备案和严格审核",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-20T09:29:04+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7720244161286897679",
+      "bvid": "",
+      "title_key": "2027ai迎来十倍加速",
+      "title": "2027：AI 迎来十倍加速",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-20T09:29:04+08:00"
     }
   ]
 }
