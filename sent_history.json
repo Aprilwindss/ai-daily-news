@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-21T09:36:45+08:00",
+  "updated_at": "2026-12-22T11:35:00+08:00",
   "items": [
-    {
-      "url": "https://www.bilibili.com/video/BV1atyAzoEPL",
-      "bvid": "BV1atyAzoEPL",
-      "title_key": "gpt63astra全网最离谱的7个案例",
-      "title": "GPT-6.3 Astra：全网最离谱的 7 个案例",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/041/580.htm",
-      "bvid": "",
-      "title_key": "ai大模型周榜gpt63astra前端榜登顶minimaxm4首秀杀入第13名",
-      "title": "AI 大模型周榜：GPT-6.3 Astra 前端榜登顶，MiniMax M4 首秀杀入第 13 名",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/041/665.htm",
-      "bvid": "",
-      "title_key": "松延动力发布仿生机器人xhead1全身版支持多模态仿生交互",
-      "title": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/041/560.htm",
-      "bvid": "",
-      "title_key": "赛力斯发布物理ai品牌airob12月17日将发布首款消费级四足机器人",
-      "title": "赛力斯发布物理 AI 品牌 AIROB，12 月 17 日将发布首款消费级四足机器人",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7718046720219463730",
-      "bvid": "",
-      "title_key": "说下gpt63astra到底怎么样",
-      "title": "说下 GPT-6.3-Astra 到底怎么样？",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1Y6CUzHEtS",
-      "bvid": "BV1Y6CUzHEtS",
-      "title_key": "如果把ai网断了他还能赢职业棋手吗",
-      "title": "如果把AI网断了，他还能赢职业棋手吗？",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7718358221707460635",
-      "bvid": "",
-      "title_key": "gpt63astra深度实测看了10个社区作品做了8个实验最后用它给自己剪了一期评测视频",
-      "title": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7718214018808512522",
-      "bvid": "",
-      "title_key": "gpt63astra卖家秀和买家秀完整版",
-      "title": "GPT6.3Astra卖家秀和买家秀完整版！",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636443&idx=2&sn=ea174c7333bf8c4781725fbdcfdbe9f6",
-      "bvid": "",
-      "title_key": "五道口基模组的年轻人",
-      "title": "五道口基模组的年轻人",
-      "source": "硅星人",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636382&idx=1&sn=5d2c0d7244b1d3ea3739c9525a383c7f",
-      "bvid": "",
-      "title_key": "视频生成也有了御三家",
-      "title": "视频生成，也有了“御三家”",
-      "source": "硅星人",
-      "sent_at": "2026-12-14T18:17:23+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/042/501.htm",
       "bvid": "",
@@ -641,6 +561,86 @@
       "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-21T09:36:45+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/045/470.htm",
+      "bvid": "",
+      "title_key": "openaigptada新模型击溃英伟达软件护城河优化旧显卡帮kimi省钱7200万美元",
+      "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/045/534.htm",
+      "bvid": "",
+      "title_key": "12gb显存rtx3060显卡跑起5520亿参数deepseek借助ssd每秒生成6个token",
+      "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/045/457.htm",
+      "bvid": "",
+      "title_key": "openai披露实验模型eim1配置错误智能体管自己训出的小模型叫女儿",
+      "title": "OpenAI 披露实验模型 EIM1 配置错误：智能体管自己训出的小模型叫“女儿”",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636944&idx=1&sn=54df727ccbb06b497264a4023bf6008f",
+      "bvid": "",
+      "title_key": "openai们正在用中国开源模型实现它的rsi",
+      "title": "OpenAI们正在用中国开源模型实现它的RSI",
+      "source": "硅星人",
+      "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637005&idx=1&sn=7f5ecc566b4d988135f2ddb2b309b368",
+      "bvid": "",
+      "title_key": "gpt63astra带火的codingvideo现在在libtv上一次直出了六条成片",
+      "title": "GPT-6.3 Astra 带火的 Coding Video，现在在 LibTV 上一次直出了六条成片",
+      "source": "硅星人",
+      "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637005&idx=3&sn=d464647ed96d8cb58f82b95325f6917b",
+      "bvid": "",
+      "title_key": "2027年ai加速10倍99人类还活在过去马斯克李飞飞力转",
+      "title": "2027年AI加速10倍，99%人类还活在过去！马斯克李飞飞力转",
+      "source": "硅星人",
+      "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
+      "bvid": "BV1xKURzqEbi",
+      "title_key": "鬼灭之刃无限城篇十五分钟加长版三柱大战上弦之一",
+      "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1kQ93YLE1e",
+      "bvid": "BV1kQ93YLE1e",
+      "title_key": "微信接入deepseek实测后我失眠到凌晨5点",
+      "title": "微信接入 deepseek ， 实测 后我失眠到凌晨5点！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7720948298132504614",
+      "bvid": "",
+      "title_key": "claudecode连发两大工程升级skillsovermcp正式版与evalbuilder评测闭环拆解",
+      "title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7720858163885424703",
+      "bvid": "",
+      "title_key": "ai工程师面试的30个核心概念一条从token到生产的链路",
+      "title": "AI 工程师面试的 30 个核心概念：一条从 token 到生产的链路",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-22T11:35:00+08:00"
     }
   ]
 }
