@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-22T11:35:00+08:00",
+  "updated_at": "2026-12-23T10:58:26+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/042/501.htm",
-      "bvid": "",
-      "title_key": "openai2027年将成为智能体企业元年",
-      "title": "OpenAI：2027 年将成为智能体企业元年",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636632&idx=1&sn=2b1b921de21a62b726fabdbbadf76332",
-      "bvid": "",
-      "title_key": "也许是我疯了但gpt63astra似乎真的偷刷了我的benchmark",
-      "title": "也许是我疯了，但GPT-6.3 Astra 似乎真的偷刷了我的benchmark",
-      "source": "硅星人",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/042/492.htm",
-      "bvid": "",
-      "title_key": "谷歌向全球免费用户开放geminilive高级ai智能体功能支持多任务并行执行结束对话后仍可后台工作",
-      "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1ommfzwEDw",
-      "bvid": "BV1ommfzwEDw",
-      "title_key": "首先我对deepseekv41flash1214毫无意见其次我要pro模型",
-      "title": "首先我对Deepseek V4.1 Flash 1214 毫无意见，其次我要Pro模型！！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636637&idx=2&sn=848bbf27e4b2141af2fd9bd81b4efd5a",
-      "bvid": "",
-      "title_key": "用了几天chatgpt的dot我发现它最好用的地方跟muse和小豆完全不一样",
-      "title": "用了几天 ChatGPT 的 Dot，我发现它最好用的地方，跟 Muse 和小豆完全不一样",
-      "source": "硅星人",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/042/490.htm",
-      "bvid": "",
-      "title_key": "甲骨文提前交付openai超级数据中心预计2028财年下半年现金流转正",
-      "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1btH36uEru",
-      "bvid": "BV1btH36uEru",
-      "title_key": "为什么你的deepseek和别人不一样实测揭秘",
-      "title": "为什么你的DeepSeek，和别人不一样？【实测揭秘】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7719030146166669339",
-      "bvid": "",
-      "title_key": "tibo说的对gpt63astra建模真强",
-      "title": "Tibo说的对，GPT6.3Astra建模真强！",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7719077815522181156",
-      "bvid": "",
-      "title_key": "codex63astra最新焚诀快快快快快快",
-      "title": "Codex（6.3 Astra）最新焚诀，快快快快快快。",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1KFrYY7ErP",
-      "bvid": "BV1KFrYY7ErP",
-      "title_key": "一条全解deepseek低成本做出顶级ai的神秘东方力量实测详解影响分析",
-      "title": "一条全解 DeepSeek ：低成本做出顶级AI的神秘东方力量【 实测 |详解|影响分析】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-16T00:17:19+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/042/811.htm",
       "bvid": "",
@@ -641,6 +561,86 @@
       "title": "AI 工程师面试的 30 个核心概念：一条从 token 到生产的链路",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-22T11:35:00+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637021&idx=2&sn=16f0c76377bde962d4f1075d6f4f35db",
+      "bvid": "",
+      "title_key": "刚刚claudeopus56掀桌反击霸榜力压gpt63astraai圈一夜10倍速真来了",
+      "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "source": "硅星人",
+      "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/046/018.htm",
+      "bvid": "",
+      "title_key": "it早报1223京东集团向追觅科技注资kimi首个flash模型k32flash发布人类首次完整回收轨道级火箭小鹏l4级无人驾驶出租车向公众开放",
+      "title": "IT早报 1223：京东集团向追觅科技注资；Kimi 首个 Flash 模型 K3.2 Flash 发布；人类首次完整回收轨道级火箭；小鹏 L4 级无人驾驶出租车向公众开放...",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/046/025.htm",
+      "bvid": "",
+      "title_key": "三个月暂停模型输出至少41次智能体入侵huggingface后openai要求推理研究先审后做",
+      "title": "三个月暂停模型输出至少 41 次：智能体入侵 Hugging Face 后，OpenAI 要求推理研究“先审后做”",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/046/003.htm",
+      "bvid": "",
+      "title_key": "三个月紧急熔断至少41次openai罕见披露内部ai大模型训练刹车内幕",
+      "title": "三个月紧急熔断至少 41 次：OpenAI 罕见披露内部 AI 大模型训练“刹车”内幕",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637021&idx=1&sn=da41d62fddd9de4b76ca3e9feabb6a60",
+      "bvid": "",
+      "title_key": "再看美团小美可能是pa竞争里最贴近真实需求的一个",
+      "title": "再看美团小美，可能是 PA 竞争里最贴近真实需求的一个",
+      "source": "硅星人",
+      "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7721649901454000164",
+      "bvid": "",
+      "title_key": "kimik32flash发布首款flash模型把1m上下文做到2元百万token",
+      "title": "Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637021&idx=3&sn=ca24aaafb3f9c73668fede6e45f83977",
+      "bvid": "",
+      "title_key": "今夜具身圈甚至整个ai圈注定无眠",
+      "title": "今夜，具身圈甚至整个AI圈注定无眠。",
+      "source": "硅星人",
+      "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1btH36uEru",
+      "bvid": "BV1btH36uEru",
+      "title_key": "为什么你的deepseek和别人不一样实测揭秘",
+      "title": "为什么你的DeepSeek，和别人不一样？【实测揭秘】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7721267154368282664",
+      "bvid": "",
+      "title_key": "2027年ai将加速十倍",
+      "title": "2027 年，AI 将加速十倍",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1KFrYY7ErP",
+      "bvid": "BV1KFrYY7ErP",
+      "title_key": "一条全解deepseek低成本做出顶级ai的神秘东方力量实测详解影响分析",
+      "title": "一条全解 DeepSeek ：低成本做出顶级AI的神秘东方力量【 实测 |详解|影响分析】",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-23T10:58:26+08:00"
     }
   ]
 }
