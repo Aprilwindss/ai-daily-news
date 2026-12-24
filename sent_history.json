@@ -1,167 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-23T10:58:26+08:00",
+  "updated_at": "2026-12-24T10:56:51+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/042/811.htm",
-      "bvid": "",
-      "title_key": "火山引擎谭待视频生成模型行业不存在价格战happywan与seedance25仍有差距",
-      "title": "火山引擎谭待：视频生成模型行业不存在价格战，Happywan 与 Seedance 2.5 仍有差距",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/042/966.htm",
-      "bvid": "",
-      "title_key": "anthropic联合创始人克拉克明年ai带来的冲击感将是今年的十倍",
-      "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636713&idx=2&sn=ddc7017eda075358fa12ca96612f2ccf",
-      "bvid": "",
-      "title_key": "英伟达的中国生意谁能接住",
-      "title": "英伟达的中国生意，谁能接住？",
-      "source": "硅星人",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/042/845.htm",
-      "bvid": "",
-      "title_key": "让ai告别看表头晕英伟达开源kumo新模型71万行表格轻松拿捏",
-      "title": "让 AI 告别“看表头晕”：英伟达开源 Kumo 新模型，7.1 万行表格轻松拿捏",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636713&idx=3&sn=9f5a78b9b95146c84cf737f0ba9c0c37",
-      "bvid": "",
-      "title_key": "anthropic开始用纯洁度给公司人以及ai打分",
-      "title": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
-      "source": "硅星人",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV16EU3z6EZo",
-      "bvid": "BV16EU3z6EZo",
-      "title_key": "崩坏星穹铁道走近星穹艾莲鲨鱼家政的得劲魔法",
-      "title": "《崩坏：星穹铁道》走近星穹——「艾莲：鲨鱼家政的得劲魔法」",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7719435503519891471",
-      "bvid": "",
-      "title_key": "openai刚发布的skydive是什么用法限制和优缺点一次讲清",
-      "title": "OpenAI 刚发布的 Skydive 是什么：用法、限制和优缺点一次讲清",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7719467001668091939",
-      "bvid": "",
-      "title_key": "gpt63实战半夜开持续模式写3d游戏睡醒看到翻倍账单和塑料手感我人麻了附12款爆款复现",
-      "title": "【GPT-6.3 实战】半夜开持续模式写 3D 游戏，睡醒看到翻倍账单和塑料手感我人麻了😭（附 12 款爆款复现）",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7719074274628042787",
-      "bvid": "",
-      "title_key": "ds1214顶风更新勇气可嘉实力",
-      "title": "DS1214顶风更新，勇气可嘉，实力...",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV11CgF6uE4k",
-      "bvid": "BV11CgF6uE4k",
-      "title_key": "网络热门ai鉴定deepseekharness是什么强在哪里harness实测效果如何一口气搞懂",
-      "title": "【网络热门AI鉴定】 DeepSeek Harness是什么？强在哪里？Harness 实测 效果如何？一口气搞懂！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-16T17:58:57+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/043/240.htm",
-      "bvid": "",
-      "title_key": "openai电脑操作ai工具skydive破圈控制宇树机器人37秒把可乐放进抽屉",
-      "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/043/225.htm",
-      "bvid": "",
-      "title_key": "openaiskydive刚发就被逆向自己破解自己30分钟搓出开源平替",
-      "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/043/207.htm",
-      "bvid": "",
-      "title_key": "openai更多网站放行chatgpt智能体头部站点屏蔽率降幅超一半",
-      "title": "OpenAI：更多网站放行 ChatGPT 智能体，头部站点屏蔽率降幅超一半",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV16C7N6FEcG",
-      "bvid": "BV16C7N6FEcG",
-      "title_key": "codexforcad4种codex接入cad方式从mcp到skill实测计算画图改图的ai全流程适用openclaw和claudecode",
-      "title": "【Codex for CAD】4种Codex接入CAD方式！从MCP到Skill， 实测 计算+画图+改图的AI全流程，适用OpenClaw和 Claude Code",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7719437342503534618",
-      "bvid": "",
-      "title_key": "强github72万star开源神器一行命令让所有软件都能被ai接管",
-      "title": "强！GitHub 7.2万 star 开源神器，一行命令让所有软件都能被AI接管！",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636713&idx=1&sn=aa92c0bdef97b61a11a39acdbd669570",
-      "bvid": "",
-      "title_key": "可灵卷动画pixverse卷速度怎么谁赢联合首发的libtv都在",
-      "title": "可灵卷动画， PixVerse卷速度：怎么谁赢，联合首发的LibTV 都在？",
-      "source": "硅星人",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7719401527127916598",
-      "bvid": "",
-      "title_key": "skill路由优化agent选错skill时如何用归因驱动description自进化",
-      "title": "Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636637&idx=3&sn=f043b9dcb230f818255b735d1f5e7525",
-      "bvid": "",
-      "title_key": "置身a内",
-      "title": "置身A内",
-      "source": "硅星人",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636632&idx=2&sn=b0a62f23d30fea7ba771bc0c136fa160",
-      "bvid": "",
-      "title_key": "2026年打工人给ai烧了多少钱",
-      "title": "2026年，打工人给AI烧了多少钱？",
-      "source": "硅星人",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV16xFaeLEFo",
-      "bvid": "BV16xFaeLEFo",
-      "title_key": "deepseekr1的7大隐藏提问技巧可能90的人用错了",
-      "title": "Deepseek R1的7大隐藏提问技巧，可能90%的人用错了",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-17T10:53:22+08:00"
-    },
     {
       "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636825&idx=2&sn=65da783c8b55f32f909c733d06636928",
       "bvid": "",
@@ -641,6 +481,86 @@
       "title": "一条全解 DeepSeek ：低成本做出顶级AI的神秘东方力量【 实测 |详解|影响分析】",
       "source": "B站 AI 科技",
       "sent_at": "2026-12-23T10:58:26+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/046/663.htm",
+      "bvid": "",
+      "title_key": "gpt63astra学会听声辨字仅靠手机录下的写字声ai就能猜出你写了什么",
+      "title": "GPT-6.3 Astra 学会听声辨字：仅靠手机录下的写字声，AI 就能猜出你写了什么",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-24T10:56:51+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/046/671.htm",
+      "bvid": "",
+      "title_key": "anthropic惹毛ai研究者杨立昆带头马斯克力挺claude退订潮已超30万美元",
+      "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-24T10:56:51+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/046/651.htm",
+      "bvid": "",
+      "title_key": "openai升级chatgpt与codex声音生成能力支持高保真立体声向所有付费用户开放",
+      "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力：支持高保真立体声，向所有付费用户开放",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-24T10:56:51+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7722023331121135656",
+      "bvid": "",
+      "title_key": "gptada再次论证了大睡理论的合理性",
+      "title": "GPT-Ada 再次论证了大睡理论的合理性",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-24T10:56:51+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637032&idx=2&sn=2139a1105e0c3007328ebd4d2ad43424",
+      "bvid": "",
+      "title_key": "算力阶级",
+      "title": "算力阶级",
+      "source": "硅星人",
+      "sent_at": "2026-12-24T10:56:51+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637032&idx=3&sn=6309dc43133b350feeae09578790a368",
+      "bvid": "",
+      "title_key": "一个五线小城会计用ai做出91万用户总收入0元",
+      "title": "一个五线小城会计用AI做出91万用户，总收入0元",
+      "source": "硅星人",
+      "sent_at": "2026-12-24T10:56:51+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7721562177899954185",
+      "bvid": "",
+      "title_key": "orca已经把ai代理做成了开源控制台",
+      "title": "🔥🔥Orca 已经把“AI 代理”做成了开源控制台",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-24T10:56:51+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV11CgF6uE4k",
+      "bvid": "BV11CgF6uE4k",
+      "title_key": "网络热门ai鉴定deepseekharness是什么强在哪里harness实测效果如何一口气搞懂",
+      "title": "【网络热门AI鉴定】 DeepSeek Harness是什么？强在哪里？Harness 实测 效果如何？一口气搞懂！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-24T10:56:51+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7721960987288944666",
+      "bvid": "",
+      "title_key": "2026年12月最新skill推荐15个高星skills6个实测mcp编程办公一步到位",
+      "title": "2026 年 12 月最新 Skill 推荐：15 个高星 Skills + 6 个实测 MCP，编程办公一步到位",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-24T10:56:51+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV16xFaeLEFo",
+      "bvid": "BV16xFaeLEFo",
+      "title_key": "deepseekr1的7大隐藏提问技巧可能90的人用错了",
+      "title": "Deepseek R1的7大隐藏提问技巧，可能90%的人用错了",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-24T10:56:51+08:00"
     }
   ]
 }
