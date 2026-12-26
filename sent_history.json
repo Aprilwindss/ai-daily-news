@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-25T10:47:43+08:00",
+  "updated_at": "2026-12-26T10:40:47+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/044/382.htm",
-      "bvid": "",
-      "title_key": "gpt63astra救回全盘数据从497个签名里匹配10个文件成功解开电脑bitlocker死局",
-      "title": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/044/356.htm",
-      "bvid": "",
-      "title_key": "anthropic前研究员阿莫迪曾告诉员工openai的奥尔特曼不是好人",
-      "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/044/346.htm",
-      "bvid": "",
-      "title_key": "可以同时听说看openaigptlive12语音模型深夜炸场",
-      "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1KYCKBTERZ",
-      "bvid": "BV1KYCKBTERZ",
-      "title_key": "gemini30彻底杀疯了gpt51还有活路吗",
-      "title": "Gemini 3.0 彻底杀疯了！GPT-5.1 还有活路吗？",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7720228514255011859",
-      "bvid": "",
-      "title_key": "gpt63封神视频被打假ai圈最厉害的技术是剪辑",
-      "title": "GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1U6Vn6kE7A",
-      "bvid": "BV1U6Vn6kE7A",
-      "title_key": "google唔x识广东话实测gemini粤语vs豆包粤语",
-      "title": "Google唔X识广东话！ 实测Gemini 粤语VS豆包粤语",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1HdynBrEes",
-      "bvid": "BV1HdynBrEes",
-      "title_key": "强到离谱gemini3深度实测玩法合集",
-      "title": "强到离谱？ Gemini 3深度 实测 【玩法合集】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636920&idx=3&sn=196975e2370a0efac053c953244f3d2f",
-      "bvid": "",
-      "title_key": "大上下文时代要来了",
-      "title": "“大上下文”时代要来了？",
-      "source": "硅星人",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636920&idx=1&sn=ee570472ecd7908d06f64dbd90355abb",
-      "bvid": "",
-      "title_key": "在libtv用seedance26拍文戏我们拿张曼玉和梁朝伟出了两道题",
-      "title": "在 LibTV 用 Seedance 2.6 拍文戏，我们拿张曼玉和梁朝伟出了两道题",
-      "source": "硅星人",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7719736821845704745",
-      "bvid": "",
-      "title_key": "静态ui已死把这13个动效仓库交给你的智能体",
-      "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-19T09:45:06+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/044/664.htm",
       "bvid": "",
@@ -561,6 +481,86 @@
       "title": "操，GPT给我骂爽了",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-25T10:47:43+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/797.htm",
+      "bvid": "",
+      "title_key": "anthropic研究员承认claudeopus56过度谨慎会拖慢内部工作进度",
+      "title": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-26T10:40:47+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637095&idx=2&sn=1d0964f8d7472e83c245115f28b7c92c",
+      "bvid": "",
+      "title_key": "anthropic要建一座黄金图书馆装下人类几千年的知识",
+      "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
+      "source": "硅星人",
+      "sent_at": "2026-12-26T10:40:47+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/794.htm",
+      "bvid": "",
+      "title_key": "被指偷删科学数据研究员怒斥claudeai拒绝干活可以暗改数据不行",
+      "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-26T10:40:47+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/047/774.htm",
+      "bvid": "",
+      "title_key": "研究称ai问诊经不起患者反复质疑首次回答安全率96遭反对后超八成却改口",
+      "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-26T10:40:47+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637095&idx=3&sn=ab873ff6b68f4753bede07ac03a5e3cd",
+      "bvid": "",
+      "title_key": "openai七大神秘模型连夜曝光17个ai办浪漫中式婚礼还生了个女儿",
+      "title": "OpenAI七大神秘模型连夜曝光！17个AI办浪漫中式婚礼，还生了个女儿",
+      "source": "硅星人",
+      "sent_at": "2026-12-26T10:40:47+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1uMSgzHEtC",
+      "bvid": "BV1uMSgzHEtC",
+      "title_key": "正式官宣加入中文googleantigravity界面语言疯狂杀到30种日语韩语简繁中文全员到齐",
+      "title": "正式官宣！加入中文！Google Antigravity 界面语言疯狂杀到30种，日语韩语简繁中文全员到齐！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-26T10:40:47+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7722149196346310710",
+      "bvid": "",
+      "title_key": "anthropic不让人研究预训练7000个仓库把它拉黑",
+      "title": "Anthropic 不让人研究预训练，7000 个仓库把它拉黑",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-26T10:40:47+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1bQSHzDELv",
+      "bvid": "BV1bQSHzDELv",
+      "title_key": "史书不敢细读第五期萧鸾皇帝掏出手帕当晚就要死人",
+      "title": "【史书不敢细读】第五期｜萧鸾：皇帝掏出手帕，当晚就要死人",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-26T10:40:47+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7722767952168484900",
+      "bvid": "",
+      "title_key": "几十个mcp工具把上下文吃掉一大截我写了个工具路由器只留6个召回96",
+      "title": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-26T10:40:47+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7722340985144868927",
+      "bvid": "",
+      "title_key": "让agent长在消息流里事件驱动agent的架构sql与工程边界",
+      "title": "让 Agent 长在消息流里：事件驱动 Agent 的架构、SQL 与工程边界",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-26T10:40:47+08:00"
     }
   ]
 }
