@@ -751,26 +751,40 @@ def match_bili_video_tags(
     if any(bad in title_low for bad in BILI_TITLE_TUTORIAL_KEYWORDS):
         return False, "", 0.0
 
-    # 2. 按优先级匹配 B站精准标签
+    # 2. 按优先级匹配 B站精准标签（标题命中权重高于简介，多标签累加体现内容相关度）
     matched_labels: list[str] = []
-    bonus = 0.0
+    relevance_bonus = 0.0
     for keywords, label, weight in BILI_TAG_RULES:
-        hit = False
+        hit_title = False
+        hit_desc = False
         for kw in keywords:
             if kw == "ai":
-                if AI_WORD_PATTERN.search(combined_raw):
-                    hit = True
+                if AI_WORD_PATTERN.search(title or ""):
+                    hit_title = True
                     break
+                if AI_WORD_PATTERN.search(desc or ""):
+                    hit_desc = True
             elif kw.isascii() and len(kw) <= 4:
-                if re.search(rf"(?<![a-zA-Z0-9]){re.escape(kw)}(?![a-zA-Z0-9])", combined_low):
-                    hit = True
+                pat = rf"(?<![a-zA-Z0-9]){re.escape(kw)}(?![a-zA-Z0-9])"
+                if re.search(pat, title_low):
+                    hit_title = True
                     break
-            elif kw in combined_low:
-                hit = True
-                break
-        if hit and label not in matched_labels:
+                if re.search(pat, (desc or "").lower()):
+                    hit_desc = True
+            else:
+                if kw in title_low:
+                    hit_title = True
+                    break
+                if kw in (desc or "").lower():
+                    hit_desc = True
+        if (hit_title or hit_desc) and label not in matched_labels:
             matched_labels.append(label)
-            bonus = max(bonus, weight)
+            # 标题直接命中给满分权重，仅简介命中给 65% 权重；多标签命中叠加相关度加分
+            step_score = weight if hit_title else weight * 0.65
+            if relevance_bonus == 0.0:
+                relevance_bonus = step_score
+            else:
+                relevance_bonus += min(6.0, step_score * 0.35)
 
     if not matched_labels:
         return False, "", 0.0
@@ -781,12 +795,9 @@ def match_bili_video_tags(
     if not from_search and not specific_tags and not in_tech_zone:
         return False, "", 0.0
 
-    # 组合最多 2 个核心标签展示在卡片上（如 "Antigravity · Gemini" / "Claude Code · 测评" / "智能体 · Agent"）
+    # 组合最多 2 个核心标签展示在卡片上（如 "AI资讯 · Gemini" / "Antigravity · 测评"）
     display_category = " · ".join(matched_labels[:2])
-    if len(matched_labels) >= 2:
-        bonus += 4.0
-
-    return True, display_category, bonus
+    return True, display_category, round(min(36.0, relevance_bonus), 2)
 
 
 def clean_text(raw_text: str, max_length: int = 160, fallback: str = "") -> str:
@@ -1041,7 +1052,7 @@ def match_item_topics(item: NewsItem, weekly_topics: list[WeeklyTopic]) -> tuple
             rank_weight = max(0.55, 1.0 - rank_idx * 0.04)
             topic_bonus += (18.0 if in_title else 8.0) * rank_weight
 
-    return matched[:3], round(min(42.0, topic_bonus), 2)
+    return matched[:3], round(min(50.0, topic_bonus), 2)
 
 
 def score_item_with_topics(
@@ -1050,7 +1061,7 @@ def score_item_with_topics(
     lookback_hours: int,
     weekly_topics: list[WeeklyTopic],
 ) -> None:
-    """结合「本周热词精准匹配度 + 社区互动热度 + 时间新鲜度」计算最终得分。"""
+    """结合「本周热词精准匹配度 + 垂类相关度 + 时间新鲜度 + 互动参考」计算最终得分。"""
     matched_topics, topic_bonus = match_item_topics(item, weekly_topics)
     item.matched_topics = matched_topics
 
@@ -1059,7 +1070,11 @@ def score_item_with_topics(
 
     engagement_score = 0.0
     if item.engagement_value > 0:
-        engagement_score = min(45.0, 7.5 * math.log1p(item.engagement_value))
+        # B站视频优先按相关度排序，不以播放量主导，互动仅作轻量微调（上限 10 分）
+        if item.bvid:
+            engagement_score = min(10.0, 1.8 * math.log1p(item.engagement_value))
+        else:
+            engagement_score = min(45.0, 7.5 * math.log1p(item.engagement_value))
 
     item.heat_score = round(
         item.base_weight + engagement_score + freshness_score + item.extra_bonus + topic_bonus,
@@ -1163,7 +1178,8 @@ def fetch_bilibili_ai_tech(
                 if len(summary) < 12:
                     summary = fallback_summary
 
-                engagement = views * 0.02 + likes * 0.8 + replies * 12.0 + danmaku * 2.5
+                # B站优先按相关度排序，不把播放量计入排序权重，仅保留轻量评论讨论参考
+                engagement = replies * 2.0 + likes * 0.1
 
                 items.append(
                     NewsItem(
@@ -1190,7 +1206,7 @@ def fetch_bilibili_ai_tech(
         except Exception as exc:
             logger.warning("B站子接口 [%s] 抓取异常：%s", ep_name, exc)
 
-    # 按 AI 资讯与热点关键词搜索最近 3 天内高播放视频（若遇风控则优雅退出，不影响热榜）
+    # 按 AI 资讯与热点关键词搜索最近 3 天内视频：优先按综合相关度（totalrank）排序而非播放量
     search_url = "https://api.bilibili.com/x/web-interface/search/type"
     for kw in BILI_SEARCH_TAGS:
         try:
@@ -1199,7 +1215,7 @@ def fetch_bilibili_ai_tech(
                 params={
                     "search_type": "video",
                     "keyword": kw,
-                    "order": "click",
+                    "order": "totalrank",
                     "pubtime_begin_s": bili_cutoff_ts,
                     "pubtime_end_s": now_ts,
                     "page": 1,
@@ -1215,7 +1231,7 @@ def fetch_bilibili_ai_tech(
                 break
 
             result_list = (payload.get("data") or {}).get("result") or []
-            for v in result_list:
+            for rank_pos, v in enumerate(result_list):
                 bvid = (v.get("bvid") or "").strip()
                 if not bvid or bvid in seen_bvids:
                     continue
@@ -1243,7 +1259,6 @@ def fetch_bilibili_ai_tech(
                 views = int(v.get("play") or 0)
                 replies = int(v.get("review") or 0)
                 likes = int(v.get("like") or 0)
-                danmaku = int(v.get("video_review") or 0)
                 owner = (v.get("author") or "").strip()
                 dur_text = format_duration_value(v.get("duration"))
 
@@ -1255,7 +1270,9 @@ def fetch_bilibili_ai_tech(
                 if len(summary) < 12:
                     summary = fallback_summary
 
-                engagement = views * 0.02 + likes * 0.8 + replies * 12.0 + danmaku * 2.5
+                # 按搜索相关度位次微幅加分（第 1 位 +6 分递减），不以播放量主导排序
+                rank_relevance_bonus = max(0.0, 6.0 - rank_pos * 0.6)
+                engagement = replies * 2.0 + likes * 0.1
 
                 items.append(
                     NewsItem(
@@ -1275,7 +1292,7 @@ def fetch_bilibili_ai_tech(
                         ),
                         engagement_value=engagement,
                         base_weight=23.0,
-                        extra_bonus=tag_bonus,
+                        extra_bonus=round(tag_bonus + rank_relevance_bonus, 2),
                         bvid=bvid,
                         duration_text=dur_text,
                     )
