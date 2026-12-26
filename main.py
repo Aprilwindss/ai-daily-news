@@ -77,6 +77,9 @@ DEFAULT_MAX_PER_SOURCE = 3
 # 默认热词发现与内容时间窗口：最近一周（168 小时 = 7 天）
 DEFAULT_LOOKBACK_HOURS = 168
 
+# B站视频发布时间硬性上限：严格 3 天以内（72 小时）
+DEFAULT_BILI_MAX_AGE_HOURS = 72
+
 # 跨天历史去重保留天数（默认 7 天：7 天内推过的文章与视频绝不重复推送）
 DEFAULT_HISTORY_RETENTION_DAYS = 7
 
@@ -204,6 +207,29 @@ AI_WORD_PATTERN = re.compile(r"(?<![a-zA-Z])ai(?![a-zA-Z])", re.IGNORECASE)
 
 # B站核心视频标签配置：(匹配关键词列表, 规范展示标签, 匹配加权分)
 BILI_TAG_RULES: tuple[tuple[tuple[str, ...], str, float], ...] = (
+    (
+        (
+            "ai日报",
+            "ai早报",
+            "ai晚报",
+            "ai周报",
+            "ai资讯",
+            "ai新闻",
+            "ai快讯",
+            "前沿资讯",
+            "科技资讯",
+            "大模型资讯",
+            "ai圈",
+            "重磅发布",
+            "刚刚发布",
+            "大地震",
+            "官宣",
+            "行业动态",
+            "国内外ai",
+        ),
+        "AI资讯",
+        18.0,
+    ),
     (("antigravity",), "Antigravity", 16.0),
     (("claude code", "claudecode"), "Claude Code", 16.0),
     (("gemini",), "Gemini", 15.0),
@@ -220,13 +246,14 @@ BILI_TAG_RULES: tuple[tuple[tuple[str, ...], str, float], ...] = (
     (("ai", "人工智能"), "AI", 8.0),
 )
 
-# B站精准搜索补充的标签词（聚焦实测、前沿动态与行业讨论，不搜索教学类视频）
+# B站精准搜索补充的标签词（重点聚焦近 3 天国内外 AI 日报、新闻资讯与前沿模型动态）
 BILI_SEARCH_TAGS = (
-    "Claude Code 实测",
-    "Antigravity AI",
-    "Gemini 实测",
+    "AI 日报",
+    "AI 资讯 新闻",
+    "AI 大模型 最新",
+    "Gemini OpenAI Claude",
+    "DeepSeek AI",
     "AI 智能体 Agent",
-    "DeepSeek 实测",
 )
 
 # B站严格排除词（标题+简介命中即过滤）：过滤教学/教程类视频及 AI 短剧、漫剧、翻唱、鬼畜、整活
@@ -1060,15 +1087,19 @@ def fetch_bilibili_ai_tech(
     items: list[NewsItem] = []
     seen_bvids: set[str] = set()
 
+    bili_max_age_hours = int(
+        os.getenv("BILI_MAX_AGE_HOURS") or str(DEFAULT_BILI_MAX_AGE_HOURS)
+    )
+    bili_cutoff_dt = now_bj - timedelta(hours=bili_max_age_hours)
+    bili_cutoff_ts = int(bili_cutoff_dt.timestamp())
+    now_ts = int(now_bj.timestamp())
+
     bili_headers = {
         "Referer": "https://www.bilibili.com/",
         "Origin": "https://www.bilibili.com",
     }
 
-    try:
-        session.get("https://www.bilibili.com/", headers=bili_headers, timeout=REQUEST_TIMEOUT)
-    except Exception:
-        pass
+    ensure_bilibili_cookies(session, bili_headers)
 
     endpoints = [
         ("科技区热榜", "https://api.bilibili.com/x/web-interface/ranking/v2", {"rid": 188, "type": "all"}),
@@ -1095,6 +1126,11 @@ def fetch_bilibili_ai_tech(
                 if not bvid or bvid in seen_bvids:
                     continue
 
+                # 严格要求 B站视频发布时间在最近 3 天（72 小时）以内
+                pub_dt = parse_timestamp(v.get("pubdate"), fallback_dt=now_bj)
+                if pub_dt < bili_cutoff_dt:
+                    continue
+
                 raw_title = v.get("title") or ""
                 raw_desc = v.get("desc") or ""
                 tname = v.get("tname") or ""
@@ -1117,7 +1153,6 @@ def fetch_bilibili_ai_tech(
                 danmaku = int(stat.get("danmaku") or 0)
 
                 owner = (v.get("owner") or {}).get("name") or ""
-                pub_dt = parse_timestamp(v.get("pubdate"), fallback_dt=now_bj)
                 dur_text = format_duration_value(v.get("duration"))
 
                 fallback_summary = (
@@ -1155,7 +1190,7 @@ def fetch_bilibili_ai_tech(
         except Exception as exc:
             logger.warning("B站子接口 [%s] 抓取异常：%s", ep_name, exc)
 
-    # 按精准标签尝试补充近期高热搜索视频（若遇 B站搜索风控 -412/-352 则立即优雅退出，不影响热榜）
+    # 按 AI 资讯与热点关键词搜索最近 3 天内高播放视频（若遇风控则优雅退出，不影响热榜）
     search_url = "https://api.bilibili.com/x/web-interface/search/type"
     for kw in BILI_SEARCH_TAGS:
         try:
@@ -1165,8 +1200,10 @@ def fetch_bilibili_ai_tech(
                     "search_type": "video",
                     "keyword": kw,
                     "order": "click",
+                    "pubtime_begin_s": bili_cutoff_ts,
+                    "pubtime_end_s": now_ts,
                     "page": 1,
-                    "page_size": 8,
+                    "page_size": 10,
                 },
                 headers=bili_headers,
                 timeout=(4, 8),
@@ -1181,6 +1218,11 @@ def fetch_bilibili_ai_tech(
             for v in result_list:
                 bvid = (v.get("bvid") or "").strip()
                 if not bvid or bvid in seen_bvids:
+                    continue
+
+                # 二次硬校验：严格只保留 3 天以内发布的视频
+                pub_dt = parse_timestamp(v.get("pubdate"), fallback_dt=now_bj)
+                if pub_dt < bili_cutoff_dt:
                     continue
 
                 raw_title = v.get("title") or ""
@@ -1203,7 +1245,6 @@ def fetch_bilibili_ai_tech(
                 likes = int(v.get("like") or 0)
                 danmaku = int(v.get("video_review") or 0)
                 owner = (v.get("author") or "").strip()
-                pub_dt = parse_timestamp(v.get("pubdate"), fallback_dt=now_bj)
                 dur_text = format_duration_value(v.get("duration"))
 
                 fallback_summary = (
@@ -1245,7 +1286,12 @@ def fetch_bilibili_ai_tech(
     if ok_endpoints == 0 and not items:
         return [], f"{source_name}(失败)"
 
-    logger.info("抓取成功：%s，获取 %d 条精准标签视频（已剔除短剧）", source_name, len(items))
+    logger.info(
+        "抓取成功：%s，获取 %d 条近 %d 小时内 AI 资讯/科技视频（已剔除教学与短剧）",
+        source_name,
+        len(items),
+        bili_max_age_hours,
+    )
     return items, f"{source_name}({len(items)})"
 
 

@@ -51,6 +51,7 @@ jobs:
           SMTP_HOST: ${{ secrets.SMTP_HOST || 'smtp.qq.com' }}
           SMTP_PORT: ${{ secrets.SMTP_PORT || '465' }}
           LOOKBACK_HOURS: "168"
+          BILI_MAX_AGE_HOURS: "72"
           MAX_TOTAL_ITEMS: "10"
           MAX_PER_SOURCE: "3"
           HISTORY_RETENTION_DAYS: "7"
