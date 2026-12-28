@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-27T09:59:59+08:00",
+  "updated_at": "2026-12-28T10:26:53+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/044/881.htm",
-      "bvid": "",
-      "title_key": "openai叫停eim1实验ai智能体自行设定目标并绕过安全措施",
-      "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/044/824.htm",
-      "bvid": "",
-      "title_key": "华硕董事长施崇棠物理ai将是下一波重要发展华硕将推出人形机器人",
-      "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/044/876.htm",
-      "bvid": "",
-      "title_key": "大模型摆脱矩阵乘法研究人员借助英特尔类脑芯片将ai推理能耗降低逾96",
-      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1fVhx67EgU",
-      "bvid": "BV1fVhx67EgU",
-      "title_key": "opus55gpt6sol首发实测claude再次统治世界",
-      "title": "Opus 5.5、GPT-6 Sol首发 实测 ， Claude 再次统治世界？！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7720484966560579593",
-      "bvid": "",
-      "title_key": "skydive把智能体带入实时语音时代背后的原理是什么",
-      "title": "Skydive：把智能体带入实时语音时代，背后的原理是什么？",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV12xREYgEoj",
-      "bvid": "BV12xREYgEoj",
-      "title_key": "manus能做哪些事儿和deepseek的区别是什么up主们实测回答趁热聊聊老蒋朋克周花生鹅厂程序员",
-      "title": "Manus能做哪些事儿？和 DeepSeek 的区别是什么？UP主们 实测 回答！【趁热聊聊| 老蒋×朋克周×花生×鹅厂程序员】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636931&idx=1&sn=7443f3ffe6660a3e8de3a5aa6e4b0879",
-      "bvid": "",
-      "title_key": "一家数据公司的bitterlesson成为一个复利生意",
-      "title": "一家数据公司的bitter lesson：成为一个复利生意",
-      "source": "硅星人",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636825&idx=3&sn=5b8e49c2136cd1992f08dd574085491e",
-      "bvid": "",
-      "title_key": "一个985高校学生的观察被ai折叠的大学校园",
-      "title": "一个985高校学生的观察：被 AI 折叠的大学校园",
-      "source": "硅星人",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7720476973432733736",
-      "bvid": "",
-      "title_key": "用gpt63astra和threejs做一个3d太阳系带孩子们逛一圈",
-      "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7720539858326650890",
-      "bvid": "",
-      "title_key": "chatgpt变笨了吗社区6种降智检测法我整理成了一张表附糖果题答案",
-      "title": "ChatGPT 变笨了吗？社区 6 种「降智」检测法，我整理成了一张表（附糖果题答案）",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-21T09:36:45+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/045/470.htm",
       "bvid": "",
@@ -561,6 +481,86 @@
       "title": "基于 OpenViking 搭建的 AI 同事都可以做什么？",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-27T09:59:59+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637190&idx=1&sn=6d9cd51310ab7e585d0af39f9c745093",
+      "bvid": "",
+      "title_key": "暂不上报人类43万个agent如何接管anthropic",
+      "title": "“暂不上报人类”：4.3万个Agent如何“接管”Anthropic",
+      "source": "硅星人",
+      "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Sb2VzXEea",
+      "bvid": "BV1Sb2VzXEea",
+      "title_key": "刚重置完又要重来openaicodex圣诞连续重置额度实测却曝缩水近半绿鸭ai日报1227",
+      "title": "刚重置完又要重来？OpenAI Codex圣诞连续重置额度，实测却曝缩水近半 | 绿鸭 AI日报 1227",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1CA2LzJEHa",
+      "bvid": "BV1CA2LzJEHa",
+      "title_key": "零点零3分千问大小姐豆包姐鲸鱼姬大战gpt龙姬claudegemini猫娘",
+      "title": "零点零3分 -千问大小姐、豆包姐、鲸鱼姬大战GPT龙姬、 Claude 、 Gemini 猫娘",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1U1SMz7Emq",
+      "bvid": "BV1U1SMz7Emq",
+      "title_key": "java程序员ai实战用agentscopejavaspringai和mcp从零搭建电商智能客服打通商品咨询订单查询与售后处理讲透智能体开发流程",
+      "title": "【Java程序员 AI 实战】用AgentScope-Java、Spring AI 和MCP从零搭建电商 智能 客服，打通商品咨询、订单查询与售后处理，讲透 智能体 开发流程",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/260.htm",
+      "bvid": "",
+      "title_key": "再攻数论核心难题openai宣称证明强bsd猜想距发布弱形式证明仅隔6天",
+      "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/271.htm",
+      "bvid": "",
+      "title_key": "法国ai新星mistral遭网络攻击部分vibe沙盒环境被入侵",
+      "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/262.htm",
+      "bvid": "",
+      "title_key": "谷歌为gemini新增密码分析防护禁止利用模型破解广泛使用的加密体系",
+      "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7721249845852569635",
+      "bvid": "",
+      "title_key": "这一年我们听到了好多陌生词汇那fde又又又是什么",
+      "title": "这一年我们听到了好多陌生词汇，那 FDE 又又又是什么？",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637190&idx=2&sn=7b54dd31dad9791a28acd2d2bf6e30b5",
+      "bvid": "",
+      "title_key": "沉迷ai的老板们生意更好做了吗",
+      "title": "沉迷AI的老板们，生意更好做了吗？",
+      "source": "硅星人",
+      "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7722831957391179817",
+      "bvid": "",
+      "title_key": "从llm到agent智能体究竟是如何运行的",
+      "title": "从 LLM 到 Agent：智能体究竟是如何运行的？",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-28T10:26:53+08:00"
     }
   ]
 }
