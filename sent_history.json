@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-28T10:26:53+08:00",
+  "updated_at": "2026-12-29T12:27:12+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/045/470.htm",
-      "bvid": "",
-      "title_key": "openaigptada新模型击溃英伟达软件护城河优化旧显卡帮kimi省钱7200万美元",
-      "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/045/534.htm",
-      "bvid": "",
-      "title_key": "12gb显存rtx3060显卡跑起5520亿参数deepseek借助ssd每秒生成6个token",
-      "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/045/457.htm",
-      "bvid": "",
-      "title_key": "openai披露实验模型eim1配置错误智能体管自己训出的小模型叫女儿",
-      "title": "OpenAI 披露实验模型 EIM1 配置错误：智能体管自己训出的小模型叫“女儿”",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247636944&idx=1&sn=54df727ccbb06b497264a4023bf6008f",
-      "bvid": "",
-      "title_key": "openai们正在用中国开源模型实现它的rsi",
-      "title": "OpenAI们正在用中国开源模型实现它的RSI",
-      "source": "硅星人",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637005&idx=1&sn=7f5ecc566b4d988135f2ddb2b309b368",
-      "bvid": "",
-      "title_key": "gpt63astra带火的codingvideo现在在libtv上一次直出了六条成片",
-      "title": "GPT-6.3 Astra 带火的 Coding Video，现在在 LibTV 上一次直出了六条成片",
-      "source": "硅星人",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637005&idx=3&sn=d464647ed96d8cb58f82b95325f6917b",
-      "bvid": "",
-      "title_key": "2027年ai加速10倍99人类还活在过去马斯克李飞飞力转",
-      "title": "2027年AI加速10倍，99%人类还活在过去！马斯克李飞飞力转",
-      "source": "硅星人",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1xKURzqEbi",
-      "bvid": "BV1xKURzqEbi",
-      "title_key": "鬼灭之刃无限城篇十五分钟加长版三柱大战上弦之一",
-      "title": "《鬼灭之刃：无限城篇》十五分钟加长版三柱大战上弦之一",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1kQ93YLE1e",
-      "bvid": "BV1kQ93YLE1e",
-      "title_key": "微信接入deepseek实测后我失眠到凌晨5点",
-      "title": "微信接入 deepseek ， 实测 后我失眠到凌晨5点！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7720948298132504614",
-      "bvid": "",
-      "title_key": "claudecode连发两大工程升级skillsovermcp正式版与evalbuilder评测闭环拆解",
-      "title": "Claude Code 连发两大工程升级：Skills over MCP 正式版与 /eval-builder 评测闭环拆解",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7720858163885424703",
-      "bvid": "",
-      "title_key": "ai工程师面试的30个核心概念一条从token到生产的链路",
-      "title": "AI 工程师面试的 30 个核心概念：一条从 token 到生产的链路",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-22T11:35:00+08:00"
-    },
     {
       "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637021&idx=2&sn=16f0c76377bde962d4f1075d6f4f35db",
       "bvid": "",
@@ -561,6 +481,86 @@
       "title": "从 LLM 到 Agent：智能体究竟是如何运行的？",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-28T10:26:53+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Rw2NzuEZ3",
+      "bvid": "BV1Rw2NzuEZ3",
+      "title_key": "12月29日ai早报openai让手机直接开发appclaude设备检查被叫停meta遭德国警告",
+      "title": "12月29日AI早报： OpenAI 让手机直接开发App， Claude 设备检查被叫停，Meta遭德国警告",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1JH2HzhE4i",
+      "bvid": "BV1JH2HzhE4i",
+      "title_key": "川普改口不签t3code团队正测试gpt63solgemini4carbon和neon新增密码分析防护1228ai早报",
+      "title": "川普改口不签...！T3 Code团队正测试GPT-6.3 Sol， Gemini 4 Carbon和Neon新增密码分析防护 | 12.28AI早报",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1WA2PzSEo1",
+      "bvid": "BV1WA2PzSEo1",
+      "title_key": "中配9项深度对比claudeopus56gpt63astra与gemini4neon谁最强",
+      "title": "【中配】9项深度对比： Claude Opus 5.6、GPT-6.3 Astra 与 Gemini 4 Neon 谁最强",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/890.htm",
+      "bvid": "",
+      "title_key": "曝马斯克的grok48智能指数将超越gemini4neon有望跻身全球第四ai",
+      "title": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/978.htm",
+      "bvid": "",
+      "title_key": "不止claudedesktopanthropic承认claude移动版曾收集用户数据",
+      "title": "不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/048/844.htm",
+      "bvid": "",
+      "title_key": "微软更新copilotcowork模型清单5款claude在列自家mai缺席",
+      "title": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7723178707301761075",
+      "bvid": "",
+      "title_key": "claude号被封了我用agy手搓了个开源平替3dbuilds还接上了codex",
+      "title": "Claude 号被封了，我用 agy 手搓了个开源平替 3D Builds（还接上了 Codex）",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7723180993548779556",
+      "bvid": "",
+      "title_key": "把昇腾910c真机踩过的坑做成0算力静态预检器多agent闭环11枚上游合入与deepseekv4moe实测复盘",
+      "title": "把昇腾 910C 真机踩过的坑做成 0 算力静态预检器：多 Agent 闭环、11 枚上游合入与 DeepSeek-V4 MoE 实测复盘",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637214&idx=3&sn=27b81d920830fea83110cf3ffa7f3d79",
+      "bvid": "",
+      "title_key": "ai最该被记住的可能是这些小事",
+      "title": "AI最该被记住的，可能是这些小事。。。",
+      "source": "硅星人",
+      "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637214&idx=2&sn=56e970cfac0f3c6027093e7209280150",
+      "bvid": "",
+      "title_key": "workbuddy和libtv玩一起去了",
+      "title": "WorkBuddy和LibTV玩一起去了",
+      "source": "硅星人",
+      "sent_at": "2026-12-29T12:27:12+08:00"
     }
   ]
 }
