@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-29T12:27:12+08:00",
+  "updated_at": "2026-12-30T11:04:40+08:00",
   "items": [
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637021&idx=2&sn=16f0c76377bde962d4f1075d6f4f35db",
-      "bvid": "",
-      "title_key": "刚刚claudeopus56掀桌反击霸榜力压gpt63astraai圈一夜10倍速真来了",
-      "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
-      "source": "硅星人",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/046/018.htm",
-      "bvid": "",
-      "title_key": "it早报1223京东集团向追觅科技注资kimi首个flash模型k32flash发布人类首次完整回收轨道级火箭小鹏l4级无人驾驶出租车向公众开放",
-      "title": "IT早报 1223：京东集团向追觅科技注资；Kimi 首个 Flash 模型 K3.2 Flash 发布；人类首次完整回收轨道级火箭；小鹏 L4 级无人驾驶出租车向公众开放...",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/046/025.htm",
-      "bvid": "",
-      "title_key": "三个月暂停模型输出至少41次智能体入侵huggingface后openai要求推理研究先审后做",
-      "title": "三个月暂停模型输出至少 41 次：智能体入侵 Hugging Face 后，OpenAI 要求推理研究“先审后做”",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/046/003.htm",
-      "bvid": "",
-      "title_key": "三个月紧急熔断至少41次openai罕见披露内部ai大模型训练刹车内幕",
-      "title": "三个月紧急熔断至少 41 次：OpenAI 罕见披露内部 AI 大模型训练“刹车”内幕",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637021&idx=1&sn=da41d62fddd9de4b76ca3e9feabb6a60",
-      "bvid": "",
-      "title_key": "再看美团小美可能是pa竞争里最贴近真实需求的一个",
-      "title": "再看美团小美，可能是 PA 竞争里最贴近真实需求的一个",
-      "source": "硅星人",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7721649901454000164",
-      "bvid": "",
-      "title_key": "kimik32flash发布首款flash模型把1m上下文做到2元百万token",
-      "title": "Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元/百万 token",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637021&idx=3&sn=ca24aaafb3f9c73668fede6e45f83977",
-      "bvid": "",
-      "title_key": "今夜具身圈甚至整个ai圈注定无眠",
-      "title": "今夜，具身圈甚至整个AI圈注定无眠。",
-      "source": "硅星人",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1btH36uEru",
-      "bvid": "BV1btH36uEru",
-      "title_key": "为什么你的deepseek和别人不一样实测揭秘",
-      "title": "为什么你的DeepSeek，和别人不一样？【实测揭秘】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7721267154368282664",
-      "bvid": "",
-      "title_key": "2027年ai将加速十倍",
-      "title": "2027 年，AI 将加速十倍",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1KFrYY7ErP",
-      "bvid": "BV1KFrYY7ErP",
-      "title_key": "一条全解deepseek低成本做出顶级ai的神秘东方力量实测详解影响分析",
-      "title": "一条全解 DeepSeek ：低成本做出顶级AI的神秘东方力量【 实测 |详解|影响分析】",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-23T10:58:26+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/046/663.htm",
       "bvid": "",
@@ -561,6 +481,86 @@
       "title": "WorkBuddy和LibTV玩一起去了",
       "source": "硅星人",
       "sent_at": "2026-12-29T12:27:12+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1u626zcEBQ",
+      "bvid": "BV1u626zcEBQ",
+      "title_key": "突发kimik4同分gemininemotron4胜claude52ai日报1230",
+      "title": "突发！Kimi-k4同分 Gemini ！Nemotron 4胜 Claude 5.2？ | AI日报12.30",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1bU2czHEnE",
+      "bvid": "BV1bU2czHEnE",
+      "title_key": "ai大模型编年史2022到2026每一年的最强ai都是谁gptclaudegemini王座之争",
+      "title": "【AI大模型编年史】2022到2026，每一年的最强AI都是谁？GPT、 Claude 、 Gemini 王座之争",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1pu2KzWEsS",
+      "bvid": "BV1pu2KzWEsS",
+      "title_key": "anthropic正式回应claude隐私争议承认检测超出实际需要12月29日ai日报第624期",
+      "title": "Anthropic正式回应 Claude 隐私争议，承认检测超出实际需要| 12月29日AI日报第624期",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/476.htm",
+      "bvid": "",
+      "title_key": "claude陷间谍软件风波openai顺势补刀并连送两天ai额度重置",
+      "title": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/444.htm",
+      "bvid": "",
+      "title_key": "anthropic工程师就claude桌面版越界防欺诈测试致歉大家完全有理由生气",
+      "title": "Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉：大家完全有理由生气",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/049/446.htm",
+      "bvid": "",
+      "title_key": "何小鹏三到四年后小鹏人形机器人业务将比汽车更赚钱",
+      "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7724012861504323624",
+      "bvid": "",
+      "title_key": "你的claude额度到1月4日早上都只算一半哪些人拿不到codex那边每天在重置",
+      "title": "你的 Claude 额度到 1 月 4 日早上都只算一半：哪些人拿不到，Codex 那边每天在重置",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637259&idx=1&sn=79b504c4598020fec4857b8c9746957a",
+      "bvid": "",
+      "title_key": "一个小团队的rsi评测实践只给分数的bench都是耍流氓",
+      "title": "一个小团队的RSI评测实践：只给分数的bench都是耍流氓",
+      "source": "硅星人",
+      "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637259&idx=2&sn=b22b97dc1d9db6ad1769c98482938a22",
+      "bvid": "",
+      "title_key": "没必要朝skydive缴械投降",
+      "title": "没必要朝Skydive缴械投降",
+      "source": "硅星人",
+      "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7723231933267312655",
+      "bvid": "",
+      "title_key": "在gemini平台上用harbor评估沙箱智能体",
+      "title": "在 Gemini 平台上用 Harbor 评估沙箱智能体",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-30T11:04:40+08:00"
     }
   ]
 }
