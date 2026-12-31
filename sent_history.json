@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-30T11:04:40+08:00",
+  "updated_at": "2026-12-31T11:09:20+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/046/663.htm",
-      "bvid": "",
-      "title_key": "gpt63astra学会听声辨字仅靠手机录下的写字声ai就能猜出你写了什么",
-      "title": "GPT-6.3 Astra 学会听声辨字：仅靠手机录下的写字声，AI 就能猜出你写了什么",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/046/671.htm",
-      "bvid": "",
-      "title_key": "anthropic惹毛ai研究者杨立昆带头马斯克力挺claude退订潮已超30万美元",
-      "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/046/651.htm",
-      "bvid": "",
-      "title_key": "openai升级chatgpt与codex声音生成能力支持高保真立体声向所有付费用户开放",
-      "title": "OpenAI 升级 ChatGPT 与 Codex 声音生成能力：支持高保真立体声，向所有付费用户开放",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7722023331121135656",
-      "bvid": "",
-      "title_key": "gptada再次论证了大睡理论的合理性",
-      "title": "GPT-Ada 再次论证了大睡理论的合理性",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637032&idx=2&sn=2139a1105e0c3007328ebd4d2ad43424",
-      "bvid": "",
-      "title_key": "算力阶级",
-      "title": "算力阶级",
-      "source": "硅星人",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637032&idx=3&sn=6309dc43133b350feeae09578790a368",
-      "bvid": "",
-      "title_key": "一个五线小城会计用ai做出91万用户总收入0元",
-      "title": "一个五线小城会计用AI做出91万用户，总收入0元",
-      "source": "硅星人",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7721562177899954185",
-      "bvid": "",
-      "title_key": "orca已经把ai代理做成了开源控制台",
-      "title": "🔥🔥Orca 已经把“AI 代理”做成了开源控制台",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV11CgF6uE4k",
-      "bvid": "BV11CgF6uE4k",
-      "title_key": "网络热门ai鉴定deepseekharness是什么强在哪里harness实测效果如何一口气搞懂",
-      "title": "【网络热门AI鉴定】 DeepSeek Harness是什么？强在哪里？Harness 实测 效果如何？一口气搞懂！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7721960987288944666",
-      "bvid": "",
-      "title_key": "2026年12月最新skill推荐15个高星skills6个实测mcp编程办公一步到位",
-      "title": "2026 年 12 月最新 Skill 推荐：15 个高星 Skills + 6 个实测 MCP，编程办公一步到位",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV16xFaeLEFo",
-      "bvid": "BV16xFaeLEFo",
-      "title_key": "deepseekr1的7大隐藏提问技巧可能90的人用错了",
-      "title": "Deepseek R1的7大隐藏提问技巧，可能90%的人用错了",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-24T10:56:51+08:00"
-    },
     {
       "url": "https://www.bilibili.com/video/BV1mKSbzvE5M",
       "bvid": "BV1mKSbzvE5M",
@@ -561,6 +481,86 @@
       "title": "在 Gemini 平台上用 Harbor 评估沙箱智能体",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2026-12-30T11:04:40+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/050/077.htm",
+      "bvid": "",
+      "title_key": "隔12天就变笨了openaigpt63astraai被曝暗中降智",
+      "title": "隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Lh2yzXEQe",
+      "bvid": "BV1Lh2yzXEQe",
+      "title_key": "ai模型怎么选chatgptclaudegemini订阅与额度全解析选一个好的ai真的没那么难",
+      "title": "AI模型怎么选？ChatGPT、 Claude 、 Gemini 订阅与额度全解析：选一个好的AI，真的没那么难！",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Wj2yzPEV5",
+      "bvid": "BV1Wj2yzPEV5",
+      "title_key": "死性不改claude再被曝内置两套设备指纹采集系统codex额度已重置近期最后一次研究者称anthropic拒退10万美元1230ai晚报",
+      "title": "死性不改！ Claude 再被曝内置两套设备指纹采集系统；Codex额度已重置，近期最后一次；研究者称Anthropic拒退10万美元 | 12.30 AI晚报",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ms2rzFE8X",
+      "bvid": "BV1ms2rzFE8X",
+      "title_key": "grok48仅内测claude藏模块查电脑gemini4neon2现身gpt63sol传泄露fable55传闻magi2开放权重",
+      "title": "Grok 4.8仅内测！ Claude 藏模块查电脑， Gemini 4 Neon 2现身，GPT-6.3 Sol传泄露，Fable 5.5传闻，MAGI-2开放权重",
+      "source": "B站 AI 科技",
+      "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/050/073.htm",
+      "bvid": "",
+      "title_key": "纽约时报曝grok秘密蒸馏claude模型超一年马斯克怒斥地球最垃圾报纸",
+      "title": "《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克怒斥“地球最垃圾报纸”",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/050/099.htm",
+      "bvid": "",
+      "title_key": "微软office掌门人放狠话chatgpt和claude做的ai办公软件只是玩具",
+      "title": "微软 Office 掌门人放狠话：ChatGPT 和 Claude 做的 AI 办公软件只是“玩具”",
+      "source": "IT之家 · AI",
+      "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637347&idx=1&sn=66352339ca5e44bf626a3f6cbeac86c9",
+      "bvid": "",
+      "title_key": "大模型从未如此危险",
+      "title": "大模型从未如此危险",
+      "source": "硅星人",
+      "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7724495753477816346",
+      "bvid": "",
+      "title_key": "用gpt63astra指挥mira搭建agent工厂太顶了保姆级教程建议收藏",
+      "title": "用 GPT-6.3 Astra 指挥 Mira 搭建 Agent 工厂，太顶了（保姆级教程，建议收藏）",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7724673266463588403",
+      "bvid": "",
+      "title_key": "skydive平替freefall做ui自动化快是真的快",
+      "title": "skydive平替freefall做UI自动化，快是真的快...",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637347&idx=3&sn=2934cd1a000038551a1796be49d4d6ee",
+      "bvid": "",
+      "title_key": "ai靠支付漏洞从银行转走数百万那我的钱包还安全吗",
+      "title": "AI靠支付漏洞从银行转走数百万，那我的钱包还安全吗。。。",
+      "source": "硅星人",
+      "sent_at": "2026-12-31T11:09:20+08:00"
     }
   ]
 }
