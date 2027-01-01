@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2026-12-31T11:09:20+08:00",
+  "updated_at": "2027-01-01T11:19:39+08:00",
   "items": [
-    {
-      "url": "https://www.bilibili.com/video/BV1mKSbzvE5M",
-      "bvid": "BV1mKSbzvE5M",
-      "title_key": "opus56到底多离谱大模型终局之战",
-      "title": "Opus5.6到底多离谱？大模型终局之战！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637062&idx=3&sn=f35b9caea8c6917fcb06b96f68880bdb",
-      "bvid": "",
-      "title_key": "不开放的openai嫌弃人类的anthropic",
-      "title": "不开放的 OpenAI，嫌弃人类的 Anthropic",
-      "source": "硅星人",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/047/299.htm",
-      "bvid": "",
-      "title_key": "两名主播用语音指令让openai旗下skydive代打堡垒之夜epic紧急发布公告封杀此类行为",
-      "title": "两名主播用语音指令让 OpenAI 旗下 Skydive 代打《堡垒之夜》，Epic 紧急发布公告封杀此类行为",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/047/260.htm",
-      "bvid": "",
-      "title_key": "openai筹建ai转型学院年薪超40万美元招校长培养ai落地推动者",
-      "title": "OpenAI 筹建 AI 转型学院：年薪超 40 万美元招校长，培养“AI 落地推动者”",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/047/271.htm",
-      "bvid": "",
-      "title_key": "黑客用ai智能体冒充空军上校注册美国国防部账号成功入侵3家国防供应商",
-      "title": "黑客用 AI 智能体冒充空军上校注册美国国防部账号，成功入侵 3 家国防供应商",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637062&idx=1&sn=d6780d4148e6b0918bed53f2be6ef7ab",
-      "bvid": "",
-      "title_key": "2026年最好的codingagent是让用户忘记coding这件事",
-      "title": "2026 年，最好的 Coding Agent，是让用户忘记 Coding 这件事",
-      "source": "硅星人",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1jkSxz5EGG",
-      "bvid": "BV1jkSxz5EGG",
-      "title_key": "山姆超市预制菜大评测40块一碗的海肠捞饭居然一群人抢着吃",
-      "title": "山姆超市预制菜大评测，40块一碗的海肠捞饭，居然一群人抢着吃",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637062&idx=2&sn=0bcf892b23e4a7f063af9be12ed2356d",
-      "bvid": "",
-      "title_key": "硅谷六十年迷幻药灵媒与人工智能",
-      "title": "硅谷六十年：迷幻药、灵媒与人工智能",
-      "source": "硅星人",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7722033861765382163",
-      "bvid": "",
-      "title_key": "opus56卖家秀和买家秀完整版",
-      "title": "Opus5.6卖家秀和买家秀完整版",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7722015328831225871",
-      "bvid": "",
-      "title_key": "操gpt给我骂爽了",
-      "title": "操，GPT给我骂爽了",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-25T10:47:43+08:00"
-    },
     {
       "url": "https://www.ithome.com/1/047/797.htm",
       "bvid": "",
@@ -561,6 +481,86 @@
       "title": "AI靠支付漏洞从银行转走数百万，那我的钱包还安全吗。。。",
       "source": "硅星人",
       "sent_at": "2026-12-31T11:09:20+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1oy28z2EnT",
+      "bvid": "BV1oy28z2EnT",
+      "title_key": "grok5正式发布智能指数追平gemini4neontibo回应codex采集用户数据争议openai又公布55篇ai数学手稿11ai早报",
+      "title": "Grok 5正式发布，智能指数追平 Gemini 4 Neon！Tibo回应Codex采集用户数据争议； OpenAI 又公布55篇AI数学手稿 | 1.1 AI早报",
+      "source": "B站 AI 科技",
+      "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1o228zLEMD",
+      "bvid": "BV1o228zLEMD",
+      "title_key": "grok5开放测试geminiflash付费价格翻倍codex回应代码上传问题20270101ai日报",
+      "title": "Grok 5 开放测试，Gemini Flash 付费价格翻倍，Codex 回应代码上传问题｜2027-01-01 AI日报",
+      "source": "B站 AI 科技",
+      "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1792szKEW1",
+      "bvid": "BV1792szKEW1",
+      "title_key": "openaia及谷歌优惠到期6款geminiapi费用翻倍谁串得过tibocodex元旦再重置曝neon2现身github1231ai晚报",
+      "title": "OpenAI 、A\\及谷歌优惠到期，6款 Gemini API费用翻倍；谁串得过 Tibo？Codex元旦再重置；曝Neon 2现身GitHub|12.31AI晚报",
+      "source": "B站 AI 科技",
+      "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637430&idx=2&sn=f321ca1c669013a6d786ed985f1521ad",
+      "bvid": "",
+      "title_key": "马斯克被曝秘密蒸馏claude超一年grok48或复刻出满血opus56",
+      "title": "马斯克被曝秘密蒸馏Claude超一年！Grok 4.8或复刻出「满血Opus 5.6」",
+      "source": "硅星人",
+      "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637430&idx=1&sn=90475227aad3a1a1a6eb136586f2feb0",
+      "bvid": "",
+      "title_key": "实测magi25我们让codex给ai演员讲戏",
+      "title": "实测 MAGI-2.5，我们让 Codex 给 AI 演员讲戏",
+      "source": "硅星人",
+      "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/050/668.htm",
+      "bvid": "",
+      "title_key": "华为昇腾atlas650e推理提速deepseekv41flash单卡解码突破5000tokenss吞吐最高提升814",
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "source": "IT之家 · AI",
+      "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/050/682.htm",
+      "bvid": "",
+      "title_key": "spacexsi开年炸场grok5模型测试版上线首次回复快60还复刻了曼哈顿",
+      "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+      "source": "IT之家 · AI",
+      "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/050/652.htm",
+      "bvid": "",
+      "title_key": "高端光模块出口飙涨超10000国产ai算力硬件成2026外贸新动能",
+      "title": "高端光模块出口飙涨超 10000%，国产 AI 算力硬件成 2026 外贸新动能",
+      "source": "IT之家 · AI",
+      "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7724927875980148755",
+      "bvid": "",
+      "title_key": "读完167个仓库的228份agentsmdclaudemd7079条规则里只有35写了什么时候不适用",
+      "title": "读完 167 个仓库的 228 份 AGENTS.md/CLAUDE.md：7079 条规则里，只有 3.5% 写了「什么时候不适用」",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7724967312226730010",
+      "bvid": "",
+      "title_key": "22万星开源神器orca保姆级教程一个窗口管9个ai干活claude额度省一大半",
+      "title": "22万星开源神器Orca保姆级教程：一个窗口管9个AI干活，Claude额度省一大半",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2027-01-01T11:19:39+08:00"
     }
   ]
 }
