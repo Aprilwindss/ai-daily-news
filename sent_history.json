@@ -1,87 +1,7 @@
 {
   "retention_days": 7,
-  "updated_at": "2027-01-01T11:19:39+08:00",
+  "updated_at": "2027-01-02T10:57:17+08:00",
   "items": [
-    {
-      "url": "https://www.ithome.com/1/047/797.htm",
-      "bvid": "",
-      "title_key": "anthropic研究员承认claudeopus56过度谨慎会拖慢内部工作进度",
-      "title": "Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637095&idx=2&sn=1d0964f8d7472e83c245115f28b7c92c",
-      "bvid": "",
-      "title_key": "anthropic要建一座黄金图书馆装下人类几千年的知识",
-      "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
-      "source": "硅星人",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/047/794.htm",
-      "bvid": "",
-      "title_key": "被指偷删科学数据研究员怒斥claudeai拒绝干活可以暗改数据不行",
-      "title": "被指偷删科学数据！研究员怒斥 Claude AI：拒绝干活可以，暗改数据不行",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
-    {
-      "url": "https://www.ithome.com/1/047/774.htm",
-      "bvid": "",
-      "title_key": "研究称ai问诊经不起患者反复质疑首次回答安全率96遭反对后超八成却改口",
-      "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
-      "source": "IT之家 · AI",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
-    {
-      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637095&idx=3&sn=ab873ff6b68f4753bede07ac03a5e3cd",
-      "bvid": "",
-      "title_key": "openai七大神秘模型连夜曝光17个ai办浪漫中式婚礼还生了个女儿",
-      "title": "OpenAI七大神秘模型连夜曝光！17个AI办浪漫中式婚礼，还生了个女儿",
-      "source": "硅星人",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1uMSgzHEtC",
-      "bvid": "BV1uMSgzHEtC",
-      "title_key": "正式官宣加入中文googleantigravity界面语言疯狂杀到30种日语韩语简繁中文全员到齐",
-      "title": "正式官宣！加入中文！Google Antigravity 界面语言疯狂杀到30种，日语韩语简繁中文全员到齐！",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7722149196346310710",
-      "bvid": "",
-      "title_key": "anthropic不让人研究预训练7000个仓库把它拉黑",
-      "title": "Anthropic 不让人研究预训练，7000 个仓库把它拉黑",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
-    {
-      "url": "https://www.bilibili.com/video/BV1bQSHzDELv",
-      "bvid": "BV1bQSHzDELv",
-      "title_key": "史书不敢细读第五期萧鸾皇帝掏出手帕当晚就要死人",
-      "title": "【史书不敢细读】第五期｜萧鸾：皇帝掏出手帕，当晚就要死人",
-      "source": "B站 AI 科技",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7722767952168484900",
-      "bvid": "",
-      "title_key": "几十个mcp工具把上下文吃掉一大截我写了个工具路由器只留6个召回96",
-      "title": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
-    {
-      "url": "https://juejin.cn/post/7722340985144868927",
-      "bvid": "",
-      "title_key": "让agent长在消息流里事件驱动agent的架构sql与工程边界",
-      "title": "让 Agent 长在消息流里：事件驱动 Agent 的架构、SQL 与工程边界",
-      "source": "掘金 · AI / 独立开发",
-      "sent_at": "2026-12-26T10:40:47+08:00"
-    },
     {
       "url": "https://www.bilibili.com/video/BV1gt2VzsEmt",
       "bvid": "BV1gt2VzsEmt",
@@ -561,6 +481,86 @@
       "title": "22万星开源神器Orca保姆级教程：一个窗口管9个AI干活，Claude额度省一大半",
       "source": "掘金 · AI / 独立开发",
       "sent_at": "2027-01-01T11:19:39+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Nb28zZE4E",
+      "bvid": "BV1Nb28zZE4E",
+      "title_key": "连夜被告又涨价geminiflash今起翻倍claude明文泄标题遭集体诉讼codex再重置0101ai早报",
+      "title": "连夜被告又涨价！ Gemini Flash今起翻倍， Claude 明文泄标题遭集体诉讼，Codex再重置｜01.01 AI早报",
+      "source": "B站 AI 科技",
+      "sent_at": "2027-01-02T10:57:17+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1wB2az8Efx",
+      "bvid": "BV1wB2az8Efx",
+      "title_key": "2026数学核弹全览3分钟一口气看完2026ai送走的174项数学难题千禧年1747openaiclaudegemini",
+      "title": "【2026数学核弹全览】3分钟一口气看完 2026AI 送走的 174 项数学难题！千禧年 1/7→4/7！【 OpenAI & Claude & Gemini 】",
+      "source": "B站 AI 科技",
+      "sent_at": "2027-01-02T10:57:17+08:00"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1vg2azUEVg",
+      "bvid": "BV1vg2azUEVg",
+      "title_key": "codex元旦重置来了grok5开放申请两款gemini接口价格翻倍紫鸦ai日报第84期",
+      "title": "Codex 元旦重置来了！Grok 5 开放申请，两款 Gemini 接口价格翻倍｜紫鸦 AI 日报第84期",
+      "source": "B站 AI 科技",
+      "sent_at": "2027-01-02T10:57:17+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/050/822.htm",
+      "bvid": "",
+      "title_key": "中国联通宣布元景算力接入腾讯workbuddy词元包10元月起可选deepseekv4flash等模型",
+      "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
+      "source": "IT之家 · AI",
+      "sent_at": "2027-01-02T10:57:17+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/050/862.htm",
+      "bvid": "",
+      "title_key": "马斯克同行就该互帮互助我不介意对手用grok5搞ai研发",
+      "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+      "source": "IT之家 · AI",
+      "sent_at": "2027-01-02T10:57:17+08:00"
+    },
+    {
+      "url": "https://www.ithome.com/1/050/820.htm",
+      "bvid": "",
+      "title_key": "亚马逊热销儿童玩具手机被claude扒出暗藏联网程序开机满20天首次联系服务器还能按指令发短信",
+      "title": "亚马逊热销儿童玩具手机被 Claude 扒出暗藏联网程序：开机满 20 天首次联系服务器，还能按指令发短信",
+      "source": "IT之家 · AI",
+      "sent_at": "2027-01-02T10:57:17+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637477&idx=2&sn=80a4ff3aa17e60a0494166776ae6448c",
+      "bvid": "",
+      "title_key": "2027年这7个ai赛道最卷",
+      "title": "2027年，这7个AI赛道最卷",
+      "source": "硅星人",
+      "sent_at": "2027-01-02T10:57:17+08:00"
+    },
+    {
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637477&idx=1&sn=2f7883c8dd9671bb9cd6e0db1c0abb52",
+      "bvid": "",
+      "title_key": "seedworld给seedance加上coding就是一个世界",
+      "title": "SeedWorld：给Seedance加上coding，就是一个世界",
+      "source": "硅星人",
+      "sent_at": "2027-01-02T10:57:17+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7725054417531863081",
+      "bvid": "",
+      "title_key": "glm53flash白嫖500万免费额度智谱api接入claudecodeccswitch配置教程",
+      "title": "GLM‑5.3‑Flash 白嫖500万免费额度！智谱 API 接入 Claude Code + CC Switch配置教程",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2027-01-02T10:57:17+08:00"
+    },
+    {
+      "url": "https://juejin.cn/post/7724985308610248730",
+      "bvid": "",
+      "title_key": "验收全绿页面空白给aiagent加提醒为什么没用",
+      "title": "验收全绿，页面空白：给 AI Agent 加提醒为什么没用",
+      "source": "掘金 · AI / 独立开发",
+      "sent_at": "2027-01-02T10:57:17+08:00"
     }
   ]
 }
